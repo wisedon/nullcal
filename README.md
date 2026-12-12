@@ -3,6 +3,7 @@
 Reproducibility materials for the NULLCAL study, manuscript v38.
 
 **Release:** v1.0.0  
+**Archive DOI:** [10.5281/zenodo.25110062](https://doi.org/10.5281/zenodo.25110062)  
 **Analysis protocol:** `paired-oof-common-seed-v2`  
 **Repository:** https://github.com/wisedon/nullcal
 

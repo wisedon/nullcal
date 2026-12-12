@@ -9,4 +9,4 @@ First public reproducibility release for manuscript v38.
 - Retains public-data inputs and literature-audit records, with restoration instructions for one GEO matrix exceeding GitHub's single-file limit.
 - Replaces local absolute paths with portable relative paths without changing numerical result payloads.
 
-The archival DOI should refer to this specific release after Zenodo archives the GitHub `v1.0.0` Release.
+Archival DOI: [10.5281/zenodo.25110062](https://doi.org/10.5281/zenodo.25110062), referring to the GitHub `v1.0.0` Release archived by Zenodo.
