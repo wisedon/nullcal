@@ -1,0 +1,573 @@
+{
+  "scope": "Only the 77 post-exclusion candidate body-text values were audited; this is not an exhaustive re-extraction of every AUC in each article.",
+  "counting_rule": "Exact numeric AUC stated in author-written narrative or a formal caption. Repeated descriptions of the same gene/model/dataset result are deduplicated. Image-only values, inequalities, thresholds and range endpoints are excluded. Values outside the original candidate set are not added.",
+  "records": [
+    {
+      "pmid": "39583859",
+      "pmcid": "PMC11583769",
+      "title": "Exploring Cuproptosis-Related Genes and Diagnostic Models in Renal Ischemia-Reperfusion Injury Using Bioinformatics, Machine Learning, and Experimental Validation.",
+      "candidate_values": [
+        0.813,
+        0.741,
+        0.834,
+        0.909,
+        0.75
+      ],
+      "verified_values": [
+        0.813,
+        0.741,
+        0.834,
+        0.909,
+        0.75
+      ],
+      "n_candidate_values": 5,
+      "n_verified_values": 5,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "LIPT1 single gene=GSE43974 model dataset; apparent; Results/Fig.3F-G",
+        "four-gene CMGM=GSE30718 external validation; external; Results/Fig.3H-I",
+        "four-gene CMGM=results sentence says GSE13906, other locations GSE139061; external; Results/Fig.3J-K",
+        "multi-gene SVM model=GSE43974 modeling data; evaluation scale not explicit as OOF; unclear; Results/Fig.7E",
+        "multi-gene predictive/SVM model=GSE30718 external validation; external; Results/Fig.7I"
+      ],
+      "evidence": "Maximum candidate AUC=0.909 is a multi-gene SVM result; repeated CV was reported, but explicit final-model OOF evaluation was not. Dataset spelling GSE13906/GSE139061 is preserved as an audit note.",
+      "max_auc_in_audited_set": 0.909,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "unclear"
+    },
+    {
+      "pmid": "40034711",
+      "pmcid": "PMC11872941",
+      "title": "Comprehensive analysis of immunogenic cell death-related genes in liver ischemia-reperfusion injury.",
+      "candidate_values": [
+        0.993
+      ],
+      "verified_values": [
+        0.993
+      ],
+      "n_candidate_values": 1,
+      "n_verified_values": 1,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "RF and SVM multi-gene models=training GSE151648; apparent; Results/Fig.8A; one candidate numeric value retained without expanding the set"
+      ],
+      "evidence": "RF and SVM had the same AUC=0.993 in training dataset GSE151648. The audit retains the original single candidate value and does not add new values.",
+      "max_auc_in_audited_set": 0.993,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "apparent"
+    },
+    {
+      "pmid": "40091022",
+      "pmcid": "PMC11912741",
+      "title": "Bioinformatics identification and validation of pyroptosis-related gene for ischemic stroke.",
+      "candidate_values": [
+        0.868
+      ],
+      "verified_values": [
+        0.868
+      ],
+      "n_candidate_values": 1,
+      "n_verified_values": 1,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "eight-gene LASSO risk model=external GSE137482; external; Results/Fig.2B"
+      ],
+      "evidence": "The eight-gene risk model achieved AUC=0.868 on the external dataset GSE137482.",
+      "max_auc_in_audited_set": 0.868,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "external"
+    },
+    {
+      "pmid": "40160318",
+      "pmcid": "PMC11949969",
+      "title": "Identification of biomarkers associated with programmed cell death in liver ischemia-reperfusion injury: insights from machine learning frameworks and molecular docking in multiple cohorts.",
+      "candidate_values": [
+        0.955
+      ],
+      "verified_values": [
+        0.955
+      ],
+      "n_candidate_values": 1,
+      "n_verified_values": 1,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "11-gene Lasso+XGBoost model=average over training and three external validation sets; mixed_average; Discussion"
+      ],
+      "evidence": "The average AUC was 0.955 across the training set and three external validation sets; no per-cohort value was imputed.",
+      "max_auc_in_audited_set": 0.955,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "mixed_average"
+    },
+    {
+      "pmid": "40425614",
+      "pmcid": "PMC12117116",
+      "title": "Identifying shared hub genes in LIRI and MASLD through bioinformatics analysis and machine learning.",
+      "candidate_values": [
+        0.97,
+        0.97
+      ],
+      "verified_values": [
+        0.97,
+        0.97
+      ],
+      "n_candidate_values": 2,
+      "n_verified_values": 2,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "ADRB2 single gene=GSE151648 main analysis; apparent; Results/Fig.5e",
+        "CCL2 single gene=GSE151648 main analysis; apparent; Results/Fig.5f"
+      ],
+      "evidence": "ADRB2 and CCL2 each had AUC=0.97 in the main analysis; these are distinct genes, not duplicate descriptions.",
+      "max_auc_in_audited_set": 0.97,
+      "max_model_type": "single_gene",
+      "max_evaluation_type": "apparent"
+    },
+    {
+      "pmid": "40491449",
+      "pmcid": "PMC12146356",
+      "title": "Identification of autophagy-related genes in intestinal ischemia-reperfusion injury and their role in immune infiltration.",
+      "candidate_values": [
+        0.857
+      ],
+      "verified_values": [
+        0.857
+      ],
+      "n_candidate_values": 1,
+      "n_verified_values": 1,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "five-gene nomogram=independent GSE37013; external; Results 3.6/Fig.8C"
+      ],
+      "evidence": "The five-gene model yielded AUC=0.857 in GSE37013; the training-set AUC=1 was outside the original candidate set and was not added.",
+      "max_auc_in_audited_set": 0.857,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "external"
+    },
+    {
+      "pmid": "40510362",
+      "pmcid": "PMC12158706",
+      "title": "Identification of diagnostic genes for myocardial ischemia reperfusion injury associated with metabolic syndrome through the integration of bioinformatics analysis, molecular docking and experimental validation.",
+      "candidate_values": [
+        0.938,
+        0.875,
+        0.969,
+        0.875,
+        0.969,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "verified_values": [
+        0.938,
+        0.875,
+        0.969,
+        0.875,
+        0.969,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_candidate_values": 8,
+      "n_verified_values": 8,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "DAK single gene=GSE6381 training; apparent; Results/Fig.5J",
+        "GTF3C5 single gene=GSE6381 training; apparent; Results/Fig.5J",
+        "KCNMB1 single gene=GSE6381 training; apparent; Results/Fig.5J",
+        "TRAF1 single gene=GSE6381 training; apparent; Results/Fig.5J",
+        "ZNF692 single gene=GSE6381 training; apparent; Results/Fig.5J",
+        "five-gene panel=GSE6381 80:20 internal split; internal_holdout; Results/Fig.5K",
+        "four-gene panel=GSE108940 validation; external; Results/Fig.6D",
+        "four-gene panel=GSE160516 validation; external; Results/Fig.6H"
+      ],
+      "evidence": "AUC=1.000 ties between an internal-holdout five-gene panel and external four-gene panels; the per-paper maximum evaluation type is therefore mixed_tie.",
+      "max_auc_in_audited_set": 1.0,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "mixed_tie"
+    },
+    {
+      "pmid": "40692585",
+      "pmcid": "PMC12278950",
+      "title": "Identification of Ferroptosis-Related Genes in Patients with Renal Ischemia-Reperfusion Injury.",
+      "candidate_values": [
+        0.997,
+        0.958,
+        0.798,
+        0.708
+      ],
+      "verified_values": [
+        0.997,
+        0.958,
+        0.798,
+        0.708
+      ],
+      "n_candidate_values": 4,
+      "n_verified_values": 4,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "ATF3 single gene=GSE43974; apparent; Results/Fig.5",
+        "DDIT3 single gene=GSE43974; apparent; Results/Fig.5",
+        "ATF4 single gene=GSE43974; apparent; Results/Fig.5",
+        "ATG3 single gene=GSE43974; apparent; Results/Fig.5"
+      ],
+      "evidence": "ATF3, DDIT3, ATF4 and ATG3 had AUCs 0.997, 0.958, 0.798 and 0.708, respectively.",
+      "max_auc_in_audited_set": 0.997,
+      "max_model_type": "single_gene",
+      "max_evaluation_type": "apparent"
+    },
+    {
+      "pmid": "40703433",
+      "pmcid": "PMC12283725",
+      "title": "Identification of mitochondria-related genes associated with anesthetics in patients undergoing off-pump coronary artery bypass grafting surgery.",
+      "candidate_values": [
+        0.98,
+        0.95,
+        0.99
+      ],
+      "verified_values": [
+        0.98,
+        0.95,
+        0.99
+      ],
+      "n_candidate_values": 3,
+      "n_verified_values": 3,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "PPP1R15A single gene=GSE4386 post-sevoflurane vs pre-sevoflurane; apparent; formal Fig.4E caption",
+        "RGS2 single gene=GSE4386 post-propofol vs pre-propofol; apparent; formal Fig.4H caption",
+        "PPP1R15A single gene=GSE4386 post-propofol vs pre-propofol; apparent; formal Fig.4I caption"
+      ],
+      "evidence": "The formal Fig.4 caption explicitly reports AUC=0.98, 0.95 and 0.99. Narrative >0.9 was not used as a substitute.",
+      "max_auc_in_audited_set": 0.99,
+      "max_model_type": "single_gene",
+      "max_evaluation_type": "apparent"
+    },
+    {
+      "pmid": "41019433",
+      "pmcid": "PMC12461871",
+      "title": "Comprehensive analysis of aging-related genes and immune infiltration landscape in ischemic cardiomyopathy.",
+      "candidate_values": [
+        0.7,
+        0.7,
+        0.94
+      ],
+      "verified_values": [
+        0.94
+      ],
+      "n_candidate_values": 3,
+      "n_verified_values": 1,
+      "excluded_candidate_values": [
+        0.7,
+        0.7
+      ],
+      "value_source_map": [
+        "TNF+CXCL8+IL6 three-gene nomogram=GSE116250 identification/model dataset; apparent; Results/Fig.7E"
+      ],
+      "evidence": "The three-gene combination had AUC=0.94 in GSE116250. Two candidate 0.70 values were thresholds (>=0.70 or >0.70), not exact observations.",
+      "max_auc_in_audited_set": 0.94,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "apparent"
+    },
+    {
+      "pmid": "41080156",
+      "pmcid": "PMC12513390",
+      "title": "Identifying Immuno-Fibrotic Roles of Lactylation-Related T Cell Hub Genes in Renal Ischemia-Reperfusion Injury: A Multi-Omics Study and Experimental Validation.",
+      "candidate_values": [
+        0.888,
+        0.897,
+        0.861,
+        0.859,
+        0.83,
+        0.86,
+        0.87,
+        0.83,
+        0.776
+      ],
+      "verified_values": [
+        0.888,
+        0.897,
+        0.861,
+        0.859,
+        0.83,
+        0.86,
+        0.87,
+        0.83
+      ],
+      "n_candidate_values": 9,
+      "n_verified_values": 8,
+      "excluded_candidate_values": [
+        0.776
+      ],
+      "value_source_map": [
+        "RF diagnostic model=combined microarray training set; apparent; Results/Fig.4A",
+        "RF diagnostic model=combined microarray 25% internal test set; internal_holdout; Results/Fig.4B",
+        "bagged neural-network diagnostic model=training-set algorithm comparison; apparent; Results/Fig.4A",
+        "bagged-tree diagnostic model=training-set algorithm comparison; apparent; Results/Fig.4A",
+        "four-gene graft-survival model 1-year=training set; apparent; Results",
+        "four-gene graft-survival model 2-year=training set; apparent; Results",
+        "four-gene graft-survival model 3-year=training set; apparent; Results",
+        "four-gene graft-survival model 1-year=internal test set; internal_holdout; Results"
+      ],
+      "evidence": "RF AUC=0.897 came from the 25% internal holdout, not an external cohort. Candidate 0.776 was only the lower endpoint of a single-gene AUC range and was excluded.",
+      "max_auc_in_audited_set": 0.897,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "internal_holdout"
+    },
+    {
+      "pmid": "41234537",
+      "pmcid": "PMC12605187",
+      "title": "Identification and validation of mitochondrial-related genes in intestinal ischemia-reperfusion injury based on WGCNA and machine learning.",
+      "candidate_values": [
+        0.806,
+        0.806,
+        0.806
+      ],
+      "verified_values": [
+        0.806
+      ],
+      "n_candidate_values": 3,
+      "n_verified_values": 1,
+      "excluded_candidate_values": [
+        0.806,
+        0.806
+      ],
+      "value_source_map": [
+        "five-gene nomogram=external GSE37013; external; Results 3.6/Fig.8C"
+      ],
+      "evidence": "The GSE37013 validation model achieved AUC=0.806. Discussion and figure repetitions were deduplicated.",
+      "max_auc_in_audited_set": 0.806,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "external"
+    },
+    {
+      "pmid": "41347019",
+      "pmcid": "PMC12672348",
+      "title": "Analysis of hub genes temporal dynamics in cardiac ischemia/reperfusion injury: a bioinformatics and experimental study.",
+      "candidate_values": [
+        0.889,
+        0.889,
+        0.889
+      ],
+      "verified_values": [
+        0.889
+      ],
+      "n_candidate_values": 3,
+      "n_verified_values": 1,
+      "excluded_candidate_values": [
+        0.889,
+        0.889
+      ],
+      "value_source_map": [
+        "Cxcl10 single gene=6-h external GSE193997; external; Results/Fig.6D"
+      ],
+      "evidence": "Cxcl10 had AUC=0.889 in GSE193997. The abstract range endpoint and repeated discussion/caption representations are not additional results.",
+      "max_auc_in_audited_set": 0.889,
+      "max_model_type": "single_gene",
+      "max_evaluation_type": "external"
+    },
+    {
+      "pmid": "41401161",
+      "pmcid": "PMC12707633",
+      "title": "Comprehensive analysis of genes associated with necroptosis and pyroptosis in intestinal ischemia-reperfusion injury.",
+      "candidate_values": [
+        0.714,
+        0.796
+      ],
+      "verified_values": [
+        0.714,
+        0.796
+      ],
+      "n_candidate_values": 2,
+      "n_verified_values": 2,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "four-hub-gene regularized Lasso model=independent GSE37013; external; Results/Fig.9B",
+        "Ripk3 single-gene model=evaluation dataset not specified in the relevant sentence; unclear; Results/Fig.9D"
+      ],
+      "evidence": "AUC=0.796 is explicitly assigned to the single-gene Ripk3 model, but its evaluation dataset is not specified in the sentence.",
+      "max_auc_in_audited_set": 0.796,
+      "max_model_type": "single_gene",
+      "max_evaluation_type": "unclear"
+    },
+    {
+      "pmid": "41808326",
+      "pmcid": "PMC12981254",
+      "title": "Transcriptome and weighted gene co-expression network analysis identify hub genes and pathways in rat kidneys after deep hypothermic circulatory arrest.",
+      "candidate_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "verified_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_candidate_values": 10,
+      "n_verified_values": 10,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "Jun single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Atf3 single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Cebpb single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Il-1β single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Nfκbia single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Ptgs2 single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Cxcl1 single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Nfκbiz single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Zfp36 single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced",
+        "Tnfaip3 single gene=rat DHCA kidney cohort; apparent; Results/Supplementary Fig.S2 referenced"
+      ],
+      "evidence": "ROC analysis showed AUC=1.000 for each of the ten named genes; these are ten distinct single-gene results.",
+      "max_auc_in_audited_set": 1.0,
+      "max_model_type": "single_gene",
+      "max_evaluation_type": "apparent"
+    },
+    {
+      "pmid": "41880127",
+      "pmcid": "PMC13098034",
+      "title": "Regulation of Calcium Homeostasis by PIEZO1 Drives NETosis and Fibrosis in Bronchopulmonary Dysplasia.",
+      "candidate_values": [
+        0.945
+      ],
+      "verified_values": [
+        0.945
+      ],
+      "n_candidate_values": 1,
+      "n_verified_values": 1,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "TFRC single gene=merged GSE108754+GSE39840 integrative training cohort; apparent; Results/Fig.4H"
+      ],
+      "evidence": "TFRC AUC=0.945 in the integrative cohort. Other exact values discovered during review were outside the original candidate set and were not added.",
+      "max_auc_in_audited_set": 0.945,
+      "max_model_type": "single_gene",
+      "max_evaluation_type": "apparent"
+    },
+    {
+      "pmid": "42216384",
+      "pmcid": "PMC13225521",
+      "title": "Common biomarkers of Alzheimer disease and postoperative delirium.",
+      "candidate_values": [
+        0.942,
+        0.75,
+        0.942,
+        0.75,
+        0.992
+      ],
+      "verified_values": [
+        0.942,
+        0.75,
+        0.992
+      ],
+      "n_candidate_values": 5,
+      "n_verified_values": 3,
+      "excluded_candidate_values": [
+        0.942,
+        0.75
+      ],
+      "value_source_map": [
+        "23-common-gene LASSO signature=POD GSE163943; apparent; Results 3.4/Fig.5C",
+        "23-common-gene LASSO signature=AD validation GSE63061; external; Results 3.4/Fig.5D",
+        "RF model using LASSO-selected features=AD validation GSE63061; external; Results 3.5/Fig.6E"
+      ],
+      "evidence": "GSE63061 was reserved for AD model validation; RF AUC=0.992 in AD. Repeated LASSO values in narrative/captions were counted once per dataset.",
+      "max_auc_in_audited_set": 0.992,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "external"
+    },
+    {
+      "pmid": "42283098",
+      "pmcid": "PMC13261374",
+      "title": "Immune Infiltration-Related Genes as Potential Biomarkers and Predicted Targets for Renal Allograft Delayed Graft Function and Survival Outcome: An Integrated Machine Learning Approach and Drugs Analysis.",
+      "candidate_values": [
+        0.792,
+        0.774,
+        0.975,
+        0.774,
+        0.82,
+        0.714,
+        0.773,
+        0.832,
+        0.832,
+        0.975,
+        0.773
+      ],
+      "verified_values": [
+        0.792,
+        0.774,
+        0.975,
+        0.82,
+        0.714,
+        0.773,
+        0.832
+      ],
+      "n_candidate_values": 11,
+      "n_verified_values": 7,
+      "excluded_candidate_values": [
+        0.774,
+        0.832,
+        0.975,
+        0.773
+      ],
+      "value_source_map": [
+        "seven-gene DGF risk model=GSE43974 training; apparent; Results 3.3/Fig.4H",
+        "seven-gene plus donor-type RF clinical DGF model=GSE43974 training; apparent; Results 3.3/Fig.4M",
+        "seven-gene plus donor-type RF clinical DGF model=GSE43974 combined training+testing all set; mixed_pooled; Results 3.3/Fig.4M",
+        "six-gene graft-survival model 1-year=GSE21374 training; apparent; Results 3.10/Fig.10E",
+        "six-gene graft-survival model 1-year=GSE21374 internal testing; internal_holdout; Results 3.10/Fig.10F",
+        "six-gene graft-survival model 1-year=GSE21374 combined all sets; mixed_pooled; Results 3.10/Fig.10G",
+        "seven-gene DGF risk model=GSE43974 combined overall set; mixed_pooled; Results 3.3/Fig.4J"
+      ],
+      "evidence": "The all-set AUC of 0.975 was calculated on combined training and testing samples and does not represent external validation. Four repeated candidate occurrences were deduplicated.",
+      "max_auc_in_audited_set": 0.975,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "mixed_pooled"
+    },
+    {
+      "pmid": "42597971",
+      "pmcid": "PMC13469856",
+      "title": "The Identification and Experimental Validation of Monocyte/Macrophage-Related Inflammatory Hub Genes in Ventilator-Induced Lung Injury.",
+      "candidate_values": [
+        0.987,
+        0.891
+      ],
+      "verified_values": [
+        0.987,
+        0.891
+      ],
+      "n_candidate_values": 2,
+      "n_verified_values": 2,
+      "excluded_candidate_values": [],
+      "value_source_map": [
+        "Ccr1 single gene=integrated training cohort; apparent; Results/Fig.4F",
+        "Il36g single gene=integrated training cohort; apparent; Results/Fig.4F"
+      ],
+      "evidence": "Ccr1 showed the highest AUC of 0.987; Il36g and Mmp9 had AUC values of 0.891 and 0.883. Only the two original candidates are retained.",
+      "max_auc_in_audited_set": 0.987,
+      "max_model_type": "single_gene",
+      "max_evaluation_type": "apparent"
+    },
+    {
+      "pmid": "41205031",
+      "max_auc_in_audited_set": 0.93,
+      "max_model_type": "multi_gene",
+      "max_evaluation_type": "unclear",
+      "evidence": "Exact AUC=0.930 reported only in the abstract; included only in the extended sensitivity set."
+    }
+  ]
+}

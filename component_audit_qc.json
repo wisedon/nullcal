@@ -1,0 +1,100 @@
+{
+  "checked_pmids": [
+    "42941277",
+    "42745923",
+    "42712911",
+    "42283098",
+    "42265766",
+    "42249419",
+    "42238567",
+    "42216384",
+    "41880127",
+    "41347019",
+    "41205031",
+    "41080156",
+    "41019433",
+    "41007677",
+    "40918984",
+    "40778222",
+    "40510362",
+    "40425614",
+    "40091022",
+    "39920300",
+    "39902039",
+    "39583859"
+  ],
+  "disagreements": [
+    {
+      "pmid": "42712911",
+      "component": "external_validation_model",
+      "original_manual": true,
+      "qc_manual": false,
+      "section": "Materials and Methods > Screening Hub Genes by Machine Learning; Results > Validation Hub Genes in LIRI with NAFLD or NASH",
+      "short_quote": "The diagnostic capacity of the hub genes was identified by ROC curves in GSE151648 and 2 external datasets, GSE15480 and GSE23649.",
+      "reason": "GSE15480和GSE23649虽未参与特征筛选，但外部ROC是分别评价JUN、CCL2及五个NASH相关hub基因，未评价这些基因组成的最终模型或签名整体；SHAP监督模型仅在GSE151648内部拆分和交叉验证。因此不符合外部最终模型/签名验证定义。"
+    },
+    {
+      "pmid": "42238567",
+      "component": "external_validation_model",
+      "original_manual": true,
+      "qc_manual": false,
+      "section": "Results > Identification and functional enrichment analysis of DE-PCDRGs; Materials and methods > Establishment of HIRI prediction model and selection of hub DE-PCDRGs",
+      "short_quote": "Differential expression analysis of the GSE151648, GSE14951, and GSE12720 datasets identified 2183 DEGs ... Following the intersection of these DEGs with 1560 PCDRGs, 25 DE-PCDRGs were identified.",
+      "reason": "被称为testing sets的GSE14951和GSE12720与训练集一起用于差异分析、交集得到25个DE-PCDRGs，并进入101种算法组合的LOOCV比较；它们参与了特征筛选和模型选择，不是独立于特征选择、拟合或调参的外部验证集。"
+    },
+    {
+      "pmid": "41347019",
+      "component": "external_validation_model",
+      "original_manual": true,
+      "qc_manual": false,
+      "section": "Methods > ROC curve for the diagnostic potential of hub genes; Results > Evaluating hub genes diagnostic potential",
+      "short_quote": "The AUC value was used to assess the diagnostic accuracy, as it reflects the true positive rate and the true negative rate of each gene.",
+      "reason": "GSE193997、GSE58486和GSE61592用于各hub基因的表达验证和逐基因ROC，文中明确指标针对each gene；未构建或评价最终多基因模型/签名整体的诊断性能，故不能计为外部模型验证。"
+    },
+    {
+      "pmid": "40425614",
+      "component": "external_validation_model",
+      "original_manual": true,
+      "qc_manual": false,
+      "section": "Results > Expression changes and functional verification of CCL2 and ADRB2 in LIRI and MASLD",
+      "short_quote": "Moreover, the ROC curves indicated that CCL2 and ADRB2 have good diagnostic effects on LIRI.",
+      "reason": "新增GSE15480仅分别验证CCL2和ADRB2的表达及单基因诊断ROC；前文也是分别报告两个基因的AUC，未建立或评价二基因最终组合模型/签名，因此不满足最终模型/签名的外部评价要求。"
+    }
+  ],
+  "final_cv_disagreements": [
+    {
+      "pmid": "42712911",
+      "component": "cross_validation_final_evaluation",
+      "original_manual": true,
+      "qc_manual": false,
+      "section": "Materials and Methods > SHAP (SHapley Additive exPlanations) Analysis",
+      "short_quote": "Models were validated using 5-fold repeated cross-validation (trainControl). Performance was evaluated via receiver operating characteristic (ROC) curves and area under the curve (AUC) ... with the optimal model selected based on the highest AUC.",
+      "reason": "五折重复交叉验证用于多种候选监督模型的训练、ROC/AUC比较和最优模型选择；未报告选定最终模型后以其折外预测评价最终模型/签名，故cross_validation_any可为true，但最终评价应为false。"
+    },
+    {
+      "pmid": "42238567",
+      "component": "cross_validation_final_evaluation",
+      "original_manual": true,
+      "qc_manual": false,
+      "section": "Materials and methods > Establishment of HIRI prediction model and selection of hub DE-PCDRGs",
+      "short_quote": "we constructed a HIRI risk assessment model ... within a leave-one-out cross-validation (LOOCV) framework, employing 101 algorithm combinations.",
+      "reason": "LOOCV用于101种算法组合的构建、平均AUC比较及glmBoost+Lasso选择，属于模型构建和算法筛选阶段；未报告最终glmBoost+Lasso模型/签名的独立折外预测评价，不能仅凭候选模型比较记为最终CV评价阳性。"
+    },
+    {
+      "pmid": "39583859",
+      "component": "cross_validation_final_evaluation",
+      "original_manual": true,
+      "qc_manual": false,
+      "section": "Materials and Methods > Machine Learning; Result > Establishment of the 5 Hub-Gene SVM Model from RIRI Module-Associated Genes and CRDEGs-Related Clusters",
+      "short_quote": "All models were trained using repeated cross-validation methods to evaluate performance. ROC curves were generated using the pROC package to compare the discriminative ability of different models.",
+      "reason": "重复交叉验证用于RF、SVM和XGBoost候选模型的训练与相互比较，随后据ROC等选择SVM；文中未明确报告最终五基因SVM模型的折外预测或交叉验证评价，外部ROC不等同于最终CV评价，故应改为false。"
+    }
+  ],
+  "notes": [
+    "四批记录共57篇；排除embargo且无全文的PMID 41512179后为56篇。逐篇复核其中21篇changed_components非空论文，并加入另一篇cross_validation_final_evaluation=true论文39583859，checked_pmids为两者并集，共22篇。",
+    "所有22篇均查阅survey_fulltext中对应XML的Methods、Results及必要图注。PMID 40688775和42486830不属于本次组件变化或最终CV阳性复核范围，因此无需参考PMC HTML。",
+    "外部模型验证按代码本同时要求数据集独立性和最终模型/签名评价；仅确认表达，或仅对最终组成基因逐个作ROC而未评价组合模型/签名整体，均不计为外部最终模型/签名验证。",
+    "cross_validation_final_evaluation仅计最终模型或签名的折外/交叉验证预测评价；LASSO调参、特征数选择以及候选算法比较或选择阶段的CV，只支持cross_validation_any，不自动支持最终评价阳性。",
+    "同意原人工判断的记录未重复输出；未修改原batch文件、手稿或分析代码。"
+  ]
+}

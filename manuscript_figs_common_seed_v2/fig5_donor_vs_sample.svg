@@ -1,0 +1,56 @@
+<svg viewBox="0 0 680 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;font-family:Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="56.0" y1="16" x2="56.0" y2="226" stroke="#eee" stroke-width="0.8"/>
+<line x1="154.1" y1="16" x2="154.1" y2="226" stroke="#eee" stroke-width="0.8"/>
+<line x1="252.1" y1="16" x2="252.1" y2="226" stroke="#eee" stroke-width="0.8"/>
+<line x1="350.2" y1="16" x2="350.2" y2="226" stroke="#eee" stroke-width="0.8"/>
+<line x1="448.3" y1="16" x2="448.3" y2="226" stroke="#eee" stroke-width="0.8"/>
+<line x1="546.3" y1="16" x2="546.3" y2="226" stroke="#eee" stroke-width="0.8"/>
+<line x1="644.4" y1="16" x2="644.4" y2="226" stroke="#eee" stroke-width="0.8"/>
+<line x1="56" y1="226" x2="664" y2="226" stroke="#444"/>
+<line x1="56" y1="16" x2="56" y2="226" stroke="#444"/>
+<line x1="56.0" y1="226" x2="56.0" y2="230" stroke="#444"/>
+<text x="56.0" y="242" font-size="10" fill="#444" text-anchor="middle">0.70</text>
+<line x1="154.1" y1="226" x2="154.1" y2="230" stroke="#444"/>
+<text x="154.1" y="242" font-size="10" fill="#444" text-anchor="middle">0.75</text>
+<line x1="252.1" y1="226" x2="252.1" y2="230" stroke="#444"/>
+<text x="252.1" y="242" font-size="10" fill="#444" text-anchor="middle">0.80</text>
+<line x1="350.2" y1="226" x2="350.2" y2="230" stroke="#444"/>
+<text x="350.2" y="242" font-size="10" fill="#444" text-anchor="middle">0.85</text>
+<line x1="448.3" y1="226" x2="448.3" y2="230" stroke="#444"/>
+<text x="448.3" y="242" font-size="10" fill="#444" text-anchor="middle">0.90</text>
+<line x1="546.3" y1="226" x2="546.3" y2="230" stroke="#444"/>
+<text x="546.3" y="242" font-size="10" fill="#444" text-anchor="middle">0.95</text>
+<line x1="644.4" y1="226" x2="644.4" y2="230" stroke="#444"/>
+<text x="644.4" y="242" font-size="10" fill="#444" text-anchor="middle">1.00</text>
+<line x1="52" y1="174.6" x2="56" y2="174.6" stroke="#444"/>
+<text x="50" y="177.6" font-size="10" fill="#444" text-anchor="end">50</text>
+<line x1="52" y1="123.1" x2="56" y2="123.1" stroke="#444"/>
+<text x="50" y="126.1" font-size="10" fill="#444" text-anchor="end">100</text>
+<line x1="52" y1="71.7" x2="56" y2="71.7" stroke="#444"/>
+<text x="50" y="74.7" font-size="10" fill="#444" text-anchor="end">150</text>
+<line x1="52" y1="20.3" x2="56" y2="20.3" stroke="#444"/>
+<text x="50" y="23.3" font-size="10" fill="#444" text-anchor="end">200</text>
+<text x="16" y="121" font-size="11" fill="#333" text-anchor="middle" transform="rotate(-90 16 121)">Permutations</text>
+<path d="M56.0,226.0 L56.0,220.9 L79.4,220.9 L79.4,221.9 L102.8,221.9 L102.8,219.8 L126.2,219.8 L126.2,217.8 L149.5,217.8 L149.5,207.5 L172.9,207.5 L172.9,201.3 L196.3,201.3 L196.3,190.0 L219.7,190.0 L219.7,163.2 L243.1,163.2 L243.1,174.6 L266.5,174.6 L266.5,128.3 L289.8,128.3 L289.8,105.6 L313.2,105.6 L313.2,76.8 L336.6,76.8 L336.6,57.3 L360.0,57.3 L360.0,78.9 L383.4,78.9 L383.4,157.1 L406.8,157.1 L406.8,183.8 L430.2,183.8 L430.2,210.6 L453.5,210.6 L453.5,223.9 L476.9,223.9 L476.9,226.0 L500.3,226.0 L500.3,226.0 L523.7,226.0 L523.7,226.0 L547.1,226.0 L547.1,226.0 L570.5,226.0 L570.5,226.0 L593.8,226.0 L593.8,226.0 L617.2,226.0 L617.2,226.0 L640.6,226.0 L640.6,226.0 L664.0,226.0 L664.0,226.0 Z" fill="#2f6fb2" fill-opacity="0.35" stroke="#2f6fb2" stroke-opacity="0.9" stroke-width="1"/>
+<path d="M56.0,226.0 L56.0,226.0 L79.4,226.0 L79.4,226.0 L102.8,226.0 L102.8,226.0 L126.2,226.0 L126.2,226.0 L149.5,226.0 L149.5,226.0 L172.9,226.0 L172.9,226.0 L196.3,226.0 L196.3,222.9 L219.7,222.9 L219.7,221.9 L243.1,221.9 L243.1,219.8 L266.5,219.8 L266.5,221.9 L289.8,221.9 L289.8,217.8 L313.2,217.8 L313.2,213.7 L336.6,213.7 L336.6,209.5 L360.0,209.5 L360.0,200.3 L383.4,200.3 L383.4,182.8 L406.8,182.8 L406.8,171.5 L430.2,171.5 L430.2,141.6 L453.5,141.6 L453.5,124.2 L476.9,124.2 L476.9,93.3 L500.3,93.3 L500.3,48.0 L523.7,48.0 L523.7,52.1 L547.1,52.1 L547.1,108.7 L570.5,108.7 L570.5,173.5 L593.8,173.5 L593.8,215.7 L617.2,215.7 L617.2,226.0 L640.6,226.0 L640.6,226.0 L664.0,226.0 L664.0,226.0 Z" fill="#c0392b" fill-opacity="0.3" stroke="#c0392b" stroke-opacity="0.9" stroke-width="1"/>
+<line x1="326.7" y1="16" x2="326.7" y2="226" stroke="#2f6fb2" stroke-dasharray="5 3" stroke-width="1.4"/>
+<text x="326.7" y="28" font-size="9.5" fill="#2f6fb2" text-anchor="end" stroke="white" stroke-width="3" stroke-opacity="0.9" paint-order="stroke" stroke-linejoin="round">median</text>
+<line x1="502.3" y1="16" x2="502.3" y2="226" stroke="#c0392b" stroke-dasharray="5 3" stroke-width="1.4"/>
+<text x="502.3" y="28" font-size="9.5" fill="#c0392b" text-anchor="start" stroke="white" stroke-width="3" stroke-opacity="0.9" paint-order="stroke" stroke-linejoin="round">median</text>
+<line x1="408.8" y1="16" x2="408.8" y2="226" stroke="#2f6fb2" stroke-dasharray="2 3" stroke-width="1.4"/>
+<text x="408.8" y="44" font-size="9.5" fill="#2f6fb2" text-anchor="end" stroke="white" stroke-width="3" stroke-opacity="0.9" paint-order="stroke" stroke-linejoin="round">q95</text>
+<line x1="572.9" y1="16" x2="572.9" y2="226" stroke="#c0392b" stroke-dasharray="2 3" stroke-width="1.4"/>
+<text x="572.9" y="44" font-size="9.5" fill="#c0392b" text-anchor="start" stroke="white" stroke-width="3" stroke-opacity="0.9" paint-order="stroke" stroke-linejoin="round">q95</text>
+<line x1="642.0" y1="22" x2="642.0" y2="226" stroke="#2f6fb2" stroke-width="1.8"/>
+<polygon points="638.0,16 646.0,16 642.0,22" fill="#2f6fb2"/>
+<text x="642.0" y="28" font-size="9.5" fill="#2f6fb2" text-anchor="end" stroke="white" stroke-width="3" stroke-opacity="0.9" paint-order="stroke" stroke-linejoin="round">sample obs.</text>
+<line x1="644.4" y1="22" x2="644.4" y2="226" stroke="#c0392b" stroke-width="1.8"/>
+<polygon points="640.4,16 648.4,16 644.4,22" fill="#c0392b"/>
+<text x="644.4" y="60" font-size="9.5" fill="#c0392b" text-anchor="end" stroke="white" stroke-width="3" stroke-opacity="0.9" paint-order="stroke" stroke-linejoin="round">donor obs.</text>
+<text x="360" y="258" font-size="11" fill="#333" text-anchor="middle">Grid-maximum AUC under permuted labels (best of 36 variants, direction-maximized)</text>
+<rect x="56" y="267" width="12" height="10" fill="#2f6fb2" fill-opacity="0.4" stroke="#2f6fb2"/>
+<text x="73" y="276" font-size="10" fill="#333">sample-level null: median 0.838, q95 0.880, max 0.908 &#183; observed 0.999, p = 0.000999</text>
+<rect x="56" y="283" width="12" height="10" fill="#c0392b" fill-opacity="0.35" stroke="#c0392b"/>
+<text x="73" y="292" font-size="10" fill="#333">donor-level null: median 0.928, q95 0.964, max 0.982 &#183; observed 1.000, p = 0.000999</text>
+</svg>

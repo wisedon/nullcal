@@ -1,0 +1,94 @@
+{
+  "n_papers": 56,
+  "codebook_version": "1.1",
+  "components": {
+    "limma": {
+      "automatic_n": 38,
+      "automatic_percent": 67.9,
+      "manual_n": 40,
+      "manual_percent": 71.4,
+      "changes": {
+        "false_to_true": 2
+      },
+      "total_changes": 2
+    },
+    "LASSO": {
+      "automatic_n": 23,
+      "automatic_percent": 41.1,
+      "manual_n": 24,
+      "manual_percent": 42.9,
+      "changes": {
+        "false_to_true": 1
+      },
+      "total_changes": 1
+    },
+    "SVM_RFE": {
+      "automatic_n": 11,
+      "automatic_percent": 19.6,
+      "manual_n": 10,
+      "manual_percent": 17.9,
+      "changes": {
+        "true_to_false": 1
+      },
+      "total_changes": 1
+    },
+    "cross_validation_any": {
+      "automatic_n": 16,
+      "automatic_percent": 28.6,
+      "manual_n": 19,
+      "manual_percent": 33.9,
+      "changes": {
+        "true_to_false": 1,
+        "false_to_true": 4
+      },
+      "total_changes": 5
+    },
+    "external_validation_model": {
+      "automatic_n": 18,
+      "automatic_percent": 32.1,
+      "manual_n": 10,
+      "manual_percent": 17.9,
+      "changes": {
+        "true_to_false": 10,
+        "false_to_true": 2
+      },
+      "total_changes": 12
+    }
+  },
+  "cross_validation_final_evaluation": {
+    "true": 0,
+    "false_after_cv_used_for_other_stages": 19,
+    "not_applicable_no_cv_detected": 37
+  },
+  "expression_only_validation_n": 19,
+  "records_with_any_component_change": 17,
+  "total_component_flag_changes": 21,
+  "qc": {
+    "checked_pmids": [
+      "42941277",
+      "42745923",
+      "42712911",
+      "42283098",
+      "42265766",
+      "42249419",
+      "42238567",
+      "42216384",
+      "41880127",
+      "41347019",
+      "41205031",
+      "41080156",
+      "41019433",
+      "41007677",
+      "40918984",
+      "40778222",
+      "40510362",
+      "40425614",
+      "40091022",
+      "39920300",
+      "39902039",
+      "39583859"
+    ],
+    "external_validation_amendments": 4,
+    "final_cv_amendments": 3
+  }
+}

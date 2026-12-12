@@ -1,0 +1,11 @@
+﻿scenario,statistic,pilot_file,pilot_permutations,pilot_null_median,main_file,main_permutations,main_null_median,absolute_difference,within_0_005
+Design A: pre/post reperfusion,grid_maximum,paired_oof_common_seed_v2/null_cal_A_time_paired_oof_1000.json (first 200),200,0.890625,paired_oof_common_seed_v2/null_cal_A_time_paired_oof_1000.json,1000,0.8915625,0.0009375000000000355,True
+Design A: pre/post reperfusion,single_fixed_reference,paired_oof_common_seed_v2/null_cal_A_time_paired_oof_1000.json (first 200),200,0.765625,paired_oof_common_seed_v2/null_cal_A_time_paired_oof_1000.json,1000,0.7709375,0.005312500000000053,False
+Design B: IRI phenotype,grid_maximum,paired_oof_common_seed_v2/null_cal_B_iri_paired_oof_1000.json (first 200),200,1.0,paired_oof_common_seed_v2/null_cal_B_iri_paired_oof_1000.json,1000,1.0,0.0,True
+Design B: IRI phenotype,single_fixed_reference,paired_oof_common_seed_v2/null_cal_B_iri_paired_oof_1000.json (first 200),200,0.959079283887468,paired_oof_common_seed_v2/null_cal_B_iri_paired_oof_1000.json,1000,0.959079283887468,0.0,True
+GSE12720,grid_maximum,paired_oof_common_seed_v2/null_GSE12720_paired_oof_1000.json (first 200),200,1.0,paired_oof_common_seed_v2/null_GSE12720_paired_oof_1000.json,1000,1.0,0.0,True
+GSE12720,single_fixed_reference,paired_oof_common_seed_v2/null_GSE12720_paired_oof_1000.json (first 200),200,1.0,paired_oof_common_seed_v2/null_GSE12720_paired_oof_1000.json,1000,1.0,0.0,True
+GSE15480,grid_maximum,paired_oof_common_seed_v2/null_GSE15480_paired_oof_1000.json (first 200),200,1.0,paired_oof_common_seed_v2/null_GSE15480_paired_oof_1000.json,1000,1.0,0.0,True
+GSE15480,single_fixed_reference,paired_oof_common_seed_v2/null_GSE15480_paired_oof_1000.json (first 200),200,1.0,paired_oof_common_seed_v2/null_GSE15480_paired_oof_1000.json,1000,1.0,0.0,True
+GSE43974,grid_maximum,paired_oof_common_seed_v2/null_GSE43974_paired_oof_1000.json (first 200),200,0.8349481441048034,paired_oof_common_seed_v2/null_GSE43974_paired_oof_1000.json,1000,0.8380416668817123,0.0030935227769088858,True
+GSE43974,single_fixed_reference,paired_oof_common_seed_v2/null_GSE43974_paired_oof_1000.json (first 200),200,0.6739154061065226,paired_oof_common_seed_v2/null_GSE43974_paired_oof_1000.json,1000,0.6773457640380297,0.003430357931507144,True

@@ -1,0 +1,112 @@
+{
+  "dataset": "GSE43974",
+  "analysis_version": "batch check v2; supersedes asymptotic inference in v1",
+  "inputs": {
+    "series_matrix": "grid\\GSE43974\\series_matrix.txt.gz",
+    "series_matrix_sha256": "93e349de6b3ad1771af4c51d4bbac842be0adf977bc9e8132e8eac4b3547798b",
+    "labels": "grid\\GSE43974\\labels.csv",
+    "labels_sha256": "ebdb1d01f04dc8c2cdff0a9db5d7fbea8c067b5e0832c4d60c467c8517abeb7f"
+  },
+  "structure": {
+    "n_samples": 554,
+    "n_donors": 211,
+    "n_chips": 54,
+    "n_donor_chip_records": 491,
+    "donors_on_multiple_chips": 178,
+    "chips_per_donor_distribution": {
+      "1": 33,
+      "2": 76,
+      "3": 102
+    },
+    "living_donors": 37,
+    "deceased_donors": 174
+  },
+  "legacy_reproduction": {
+    "donor_first_sample_chip": {
+      "n_rows": 211,
+      "n_chips": 54,
+      "chi2": 53.11605608071125,
+      "p_asymptotic": 0.46968466886003424,
+      "dof": 53,
+      "expected_min": 0.17535545023696683,
+      "expected_lt_1": 50,
+      "expected_lt_5": 106,
+      "expected_cells": 108,
+      "warning": "Each donor occurs once, but chip assignment depends on file order and discards other chip memberships; the table is extremely sparse. Asymptotic p retained only for audit."
+    },
+    "sample_rows": {
+      "n_rows": 554,
+      "n_chips": 54,
+      "chi2": 80.05758350424611,
+      "p_asymptotic": 0.00958455957017377,
+      "dof": 53,
+      "expected_min": 0.7689530685920578,
+      "expected_lt_1": 1,
+      "expected_lt_5": 54,
+      "expected_cells": 108,
+      "warning": "Sample rows within donors are dependent and the table is sparse. Asymptotic p retained only for audit."
+    },
+    "distinct_donor_chip_records": {
+      "n_rows": 491,
+      "n_chips": 54,
+      "chi2": 68.96270728346502,
+      "p_asymptotic": 0.06933224050203278,
+      "dof": 53,
+      "expected_min": 0.6924643584521385,
+      "expected_lt_1": 12,
+      "expected_lt_5": 55,
+      "expected_cells": 108,
+      "warning": "Distinct donor-chip records within donors are dependent and the table is sparse. Asymptotic p retained only for audit."
+    },
+    "donor_first_rule": "First row in labels.csv sample order for each donor; 178/211 donors actually occur on multiple chips."
+  },
+  "replacement_permutation_check": {
+    "seed": 20261114,
+    "permutations": 100000,
+    "p_formula": "(1 + #{null >= observed}) / (R + 1)",
+    "exchangeability_assumption": "Under the null of no donor-type/chip association, donor labels were assumed exchangeable across donors for this exploratory diagnostic; no random treatment assignment was assumed. No additional stratification was introduced post hoc.",
+    "structure_preserved": "Each donor retains its complete samples, chip memberships, and number of chips; only donor labels are permuted. The same permuted labels are used for all three weightings. This preserves multi-chip structure but does not itself establish exchangeability.",
+    "statistic": "Pearson-type discrepancy T computed from weighted living/deceased counts by chip, with margins recomputed for every permutation; no chi-square distribution or degrees of freedom are used.",
+    "weightings": {
+      "equal_donor": "Distinct donor-chip membership weighted 1/k for a donor on k chips; each donor has total weight 1.",
+      "donor_chip": "Each distinct donor-chip record has weight 1; donors on more chips contribute more.",
+      "sample": "Each sample row has weight 1; donors with more samples contribute more."
+    },
+    "results": {
+      "sample": {
+        "observed_T": 80.05758350424611,
+        "p": 0.13315866841331586,
+        "n_ge_observed": 13315,
+        "null_median": 64.39448480886114,
+        "null_q95": 88.89678532384089,
+        "null_max": 160.28729535928025,
+        "total_weight": 554.0
+      },
+      "donor_chip": {
+        "observed_T": 68.962707283465,
+        "p": 0.05883941160588394,
+        "n_ge_observed": 5883,
+        "null_median": 50.79523945150018,
+        "null_q95": 70.05309302379337,
+        "null_max": 111.48859766968658,
+        "total_weight": 491.0
+      },
+      "equal_donor": {
+        "observed_T": 38.347630298549035,
+        "p": 0.01006989930100699,
+        "n_ge_observed": 1006,
+        "null_median": 24.64647043947395,
+        "null_q95": 33.818176507591566,
+        "null_max": 55.49403332585027,
+        "total_weight": 211.0
+      }
+    },
+    "interpretation": "All three p-values are exploratory and unadjusted. Equal-donor weighting showed evidence of an association, but the strength of evidence varied across weighting definitions. Chip-associated structure cannot be excluded; the observed GSE43974 contrast cannot be attributed to donor biology independently of chip structure."
+  },
+  "outputs": [
+    "supplement_table_s5_gse43974_donor_sample_chip.csv",
+    "supplement_table_s6_gse43974_chip_counts.csv",
+    "grid/GSE43974_batch_permutation_null_v2.csv.gz"
+  ],
+  "main_calibration_changed": false
+}

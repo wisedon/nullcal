@@ -1,0 +1,21 @@
+{
+  "protocol_version": "paired-oof-common-seed-v2",
+  "frozen_on": "2026-12-05",
+  "pipeline_sha256": "595560564b659ab1ebf6fa3e8c7c34cb58084448e78e26c82ceec95180f8d804",
+  "software": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.18.0",
+    "scikit_learn": "1.9.0"
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "requirements": "paired_oof_common_seed_v2/requirements.txt",
+  "manuscript_version": "v38"
+}

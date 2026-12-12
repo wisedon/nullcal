@@ -1,0 +1,25 @@
+{
+  "source": "grid/GSE43974/labels.csv",
+  "timepoint_rule": "Extract _T1_, _T2_ or _T3_ from sample identifier",
+  "donor_unit": "Full group string",
+  "rows": [
+    {"timepoint": "T1", "label": "living", "subtype": "Living", "samples": 37, "donors": 37},
+    {"timepoint": "T1", "label": "deceased", "subtype": "BD", "samples": 101, "donors": 101},
+    {"timepoint": "T1", "label": "deceased", "subtype": "DCD", "samples": 50, "donors": 50},
+    {"timepoint": "T1", "label": "deceased", "subtype": "All deceased", "samples": 151, "donors": 151},
+    {"timepoint": "T1", "label": "all", "subtype": "All", "samples": 188, "donors": 188},
+    {"timepoint": "T2", "label": "living", "subtype": "Living", "samples": 0, "donors": 0},
+    {"timepoint": "T2", "label": "deceased", "subtype": "BD", "samples": 110, "donors": 110},
+    {"timepoint": "T2", "label": "deceased", "subtype": "DCD", "samples": 53, "donors": 53},
+    {"timepoint": "T2", "label": "deceased", "subtype": "All deceased", "samples": 163, "donors": 163},
+    {"timepoint": "T2", "label": "all", "subtype": "All", "samples": 163, "donors": 163},
+    {"timepoint": "T3", "label": "living", "subtype": "Living", "samples": 34, "donors": 34},
+    {"timepoint": "T3", "label": "deceased", "subtype": "BD", "samples": 105, "donors": 105},
+    {"timepoint": "T3", "label": "deceased", "subtype": "DCD", "samples": 64, "donors": 64},
+    {"timepoint": "T3", "label": "deceased", "subtype": "All deceased", "samples": 169, "donors": 169},
+    {"timepoint": "T3", "label": "all", "subtype": "All", "samples": 203, "donors": 203}
+  ],
+  "unique_donors_across_timepoints": {"living": 37, "deceased": 174, "all": 211},
+  "t3_one_donor_one_sample": true,
+  "limitations": "T3 controls biopsy time point only and does not eliminate donor-background, BD/DCD-composition, chip or other technical differences."
+}

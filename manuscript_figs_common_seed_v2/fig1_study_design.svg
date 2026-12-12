@@ -1,0 +1,94 @@
+<svg viewBox="0 0 680 224" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;font-family:Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+
+<defs>
+  <marker id="arrw" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#555"/>
+  </marker>
+</defs>
+
+<!-- Stage 1: Survey -->
+<rect x="10" y="14" width="116" height="196" rx="6" fill="#e8f0fa" stroke="#2f6fb2" stroke-width="1.4"/>
+<rect x="10" y="14" width="116" height="26" rx="6" fill="#2f6fb2"/>
+<rect x="10" y="28" width="116" height="12" fill="#2f6fb2"/>
+<text x="68" y="31" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1. Survey</text>
+<text x="20" y="60" font-size="9" fill="#222">56 research papers</text>
+<text x="20" y="73" font-size="9" fill="#222">search 2021&#8211;2026</text>
+<text x="20" y="92" font-size="9" fill="#222">full-text extraction</text>
+<text x="20" y="105" font-size="9" fill="#222">+ 5-component audit</text>
+<text x="20" y="124" font-size="9" fill="#222">31 workflow</text>
+<text x="20" y="137" font-size="9" fill="#222">components</text>
+<text x="20" y="156" font-size="9" fill="#666">(Table 2)</text>
+
+<!-- arrow 1->2 -->
+<line x1="129" y1="112" x2="143" y2="112" stroke="#555" stroke-width="1.6" marker-end="url(#arrw)"/>
+
+<!-- Stage 2: Workflow prototype -->
+<rect x="146" y="14" width="116" height="196" rx="6" fill="#e6f4f1" stroke="#1e8a76" stroke-width="1.4"/>
+<rect x="146" y="14" width="116" height="26" rx="6" fill="#1e8a76"/>
+<rect x="146" y="28" width="116" height="12" fill="#1e8a76"/>
+<text x="204" y="26" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">2. Feature-selection</text>
+<text x="204" y="37" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">prototype</text>
+<text x="156" y="60" font-size="9" fill="#222">limma-style prefilter</text>
+<text x="156" y="79" font-size="9" fill="#222">LASSO / SVM-RFE /</text>
+<text x="156" y="92" font-size="9" fill="#222">t-test selectors</text>
+<text x="156" y="111" font-size="9" fill="#222">penalized logistic</text>
+<text x="156" y="124" font-size="9" fill="#222">regression &#8594; CV-AUC</text>
+<text x="156" y="143" font-size="9" fill="#222">36-variant grid,</text>
+<text x="156" y="156" font-size="9" fill="#222">direction maximized</text>
+
+<!-- arrow 2->3 -->
+<line x1="265" y1="112" x2="279" y2="112" stroke="#555" stroke-width="1.6" marker-end="url(#arrw)"/>
+
+<!-- Stage 3: Null calibration -->
+<rect x="282" y="14" width="116" height="196" rx="6" fill="#fdf0e3" stroke="#d9822b" stroke-width="1.4"/>
+<rect x="282" y="14" width="116" height="26" rx="6" fill="#d9822b"/>
+<rect x="282" y="28" width="116" height="12" fill="#d9822b"/>
+<text x="340" y="26" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">3. Structure-aware</text>
+<text x="340" y="37" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">null calibration</text>
+<text x="292" y="60" font-size="9" fill="#222">5 dataset&#8211;phenotype</text>
+<text x="292" y="73" font-size="9" fill="#222">scenarios, n = 21&#8211;554</text>
+<text x="292" y="92" font-size="9" fill="#222">grouped CV (donor /</text>
+<text x="292" y="105" font-size="9" fill="#222">patient integrity)</text>
+<text x="292" y="124" font-size="9" fill="#222">structure-preserving</text>
+<text x="292" y="137" font-size="9" fill="#222">permutation</text>
+<text x="292" y="156" font-size="9" fill="#222">1000 permutations</text>
+<text x="292" y="169" font-size="9" fill="#666">(p-resolution 0.001)</text>
+
+<!-- arrow 3->4 -->
+<line x1="401" y1="112" x2="415" y2="112" stroke="#555" stroke-width="1.6" marker-end="url(#arrw)"/>
+
+<!-- Stage 4: Decomposition -->
+<rect x="418" y="14" width="116" height="196" rx="6" fill="#f2ecfa" stroke="#7d5bb5" stroke-width="1.4"/>
+<rect x="418" y="14" width="116" height="26" rx="6" fill="#7d5bb5"/>
+<rect x="418" y="28" width="116" height="12" fill="#7d5bb5"/>
+<text x="476" y="31" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">4. Decomposition</text>
+<text x="428" y="53" font-size="8" font-style="italic" fill="#555">ordered, non-additive</text>
+<text x="428" y="71" font-size="8.7" fill="#222">direction diagnostic</text>
+<text x="428" y="83" font-size="8.7" fill="#222">+0.062&#8211;0.088</text>
+<text x="428" y="101" font-size="8.7" fill="#222">variant search (36)</text>
+<text x="428" y="113" font-size="8.7" fill="#222">+0.069&#8211;0.102</text>
+<text x="428" y="131" font-size="8.7" fill="#222">Protocol contrast</text>
+<text x="428" y="143" font-size="8.7" fill="#222">+0.261&#8211;0.309</text>
+<line x1="428" y1="151" x2="524" y2="151" stroke="#c9bdd9" stroke-width="0.8"/>
+<text x="428" y="163" font-size="7.8" fill="#222">Observed AUC vs null:</text>
+<text x="428" y="174" font-size="7.8" fill="#222">A full-sample p = 0.000999</text>
+<text x="428" y="186" font-size="7.8" fill="#222">GSE43974 p = 0.000999</text>
+<text x="428" y="197" font-size="7.8" fill="#222">A fold-nested p = 0.000999</text>
+
+<!-- arrow 4->5 -->
+<line x1="537" y1="112" x2="551" y2="112" stroke="#555" stroke-width="1.6" marker-end="url(#arrw)"/>
+
+<!-- Stage 5: Literature overlay -->
+<rect x="554" y="14" width="116" height="196" rx="6" fill="#eaf6ea" stroke="#3f9e4d" stroke-width="1.4"/>
+<rect x="554" y="14" width="116" height="26" rx="6" fill="#3f9e4d"/>
+<rect x="554" y="28" width="116" height="12" fill="#3f9e4d"/>
+<text x="612" y="26" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">5. Literature</text>
+<text x="612" y="37" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">overlay</text>
+<text x="564" y="60" font-size="9" fill="#222">62 verified text AUCs</text>
+<text x="564" y="73" font-size="9" fill="#222">19 source-audited papers</text>
+<text x="564" y="92" font-size="9" fill="#222">vs permutation null</text>
+<text x="564" y="105" font-size="9" fill="#222">distributions</text>
+<text x="564" y="124" font-size="9" fill="#222">descriptive,</text>
+<text x="564" y="137" font-size="9" fill="#222">not per-paper tests</text>
+</svg>

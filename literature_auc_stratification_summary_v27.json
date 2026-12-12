@@ -1,0 +1,45 @@
+{
+  "n_records": 20,
+  "excluded_pmids": [
+    "42265766",
+    "40918984",
+    "41585220"
+  ],
+  "model_type": {
+    "single_gene": {
+      "n": 8,
+      "median": 0.9784999999999999
+    },
+    "multi_gene": {
+      "n": 12,
+      "median": 0.935
+    }
+  },
+  "evaluation_type": {
+    "apparent": {
+      "n": 8,
+      "median": 0.9884999999999999
+    },
+    "internal_holdout": {
+      "n": 1,
+      "median": 0.897
+    },
+    "external": {
+      "n": 5,
+      "median": 0.868
+    },
+    "mixed_or_tied": {
+      "n": 3,
+      "median": 0.975
+    },
+    "unclear": {
+      "n": 3,
+      "median": 0.909
+    },
+    "internal_fold_out": {
+      "n": 0,
+      "median": null
+    }
+  },
+  "note": "Per-paper maximum within the source-verified candidate set plus abstract extension; not an exhaustive full-text maximum or per-paper workflow replication."
+}

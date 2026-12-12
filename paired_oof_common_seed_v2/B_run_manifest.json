@@ -1,0 +1,31 @@
+{
+  "scenario": "B",
+  "finished_utc": "2026-12-05T03:00:52.669367+00:00",
+  "pipeline_sha256": "595560564b659ab1ebf6fa3e8c7c34cb58084448e78e26c82ceec95180f8d804",
+  "output": ".\\paired_oof_common_seed_v2\\null_cal_B_iri_paired_oof_1000.json",
+  "output_sha256": "09e2cec8284f2966beba458b4bb015b1f91f18568ba5f0368850373668a24d4c",
+  "validation": ".\\paired_oof_common_seed_v2\\null_cal_B_iri_paired_oof_1000_validation.json",
+  "chunks": [
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\B_0000_0199.json",
+      "sha256": "6af11290be550998de7c88784ac0b21ea555f7354b74e621db6f1f6bfa7ac2e6"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\B_0200_0399.json",
+      "sha256": "b3d13079ebb35d8c283171cb5664d1f261ed2390176df48d8e0f04a9d466fccb"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\B_0400_0599.json",
+      "sha256": "2c17f2d5fab545c3456177ea22e4ee1e52f792f8e0060d778384199c004914a8"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\B_0600_0799.json",
+      "sha256": "91ab4da5d2b0bf9988edb7ba561c8b04af385fa73a70614156f3ca962211ec9f"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\B_0800_0999.json",
+      "sha256": "2930d91430971e7f5614f8ff772e4d845ff12ae61f5cb14eda83aca5377ebc58"
+    }
+  ],
+  "status": "PASS"
+}

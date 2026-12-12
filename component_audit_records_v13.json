@@ -1,0 +1,3023 @@
+[
+  {
+    "pmid": "42941277",
+    "pmcid": "PMC13706725",
+    "title": "Shenqi Granules Ameliorate Cerebral Ischemia-Reperfusion Injury by Regulating Glucocerebrosidase and Uridine Metabolism in Microglia.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods 2.10. Associated Targets of IS",
+        "quote": "Differential expression analysis was performed using limma to identify IS-related DEGs.",
+        "reason": "作者实际用limma进行差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见同时支持SVM与递归特征消除的实际证据。"
+      },
+      "cross_validation_any": {
+        "section": "Methods 2.14. Cell Type-Specific Uridine Consumption Assessed by Linear Mixed Model",
+        "quote": "the AUCell algorithm was independently employed to calculate the same module scores for cross-validation",
+        "reason": "此处是用AUCell复算模块评分，并非k折、留一或重复采样训练/评估；自动阳性为误报。"
+      },
+      "external_validation_model": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见独立数据集评价最终模型或签名。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [
+      "cross_validation_any"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42745923",
+    "pmcid": "PMC13574709",
+    "title": "Identification of Wnt/β-catenin- and immune-related genes in hepatic ischemia-reperfusion injury using bulk transcriptomics, single-cell RNA sequencing, and a murine model.",
+    "automatic": {
+      "limma": false,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "差异表达实际使用DESeq2，未见limma使用。"
+      },
+      "LASSO": {
+        "section": "Materials and methods: Identification of key genes",
+        "quote": "two machine learning algorithms, Boruta and least absolute shrinkage and selection operator (LASSO), were applied to refine the candidate genes",
+        "reason": "作者用glmnet实际实施LASSO并与Boruta结果取交集。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见显式交叉验证流程。"
+      },
+      "external_validation_model": {
+        "section": "Materials and methods: Data source",
+        "quote": "GSE12720 for independent validation of expression trends",
+        "reason": "独立数据集用于表达趋势及单基因区分度验证；BP神经网络仅在训练集构建，未在外部数据评价最终模型，故改为阴性并记表达验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42734444",
+    "pmcid": "PMC13667378",
+    "title": "Anesthesia inhalation agent sevoflurane induces perioperative cognitive impairment: Apelin/early growth response 1 axis induces ferritinophagy and exacerbates ferroptosis.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods: Identification of the differentially expressed genes and functional enrichment analysis",
+        "quote": "The differentially expressed genes (DEGs) were detected using the Bioconductor linear models (limma) package",
+        "reason": "作者实际用limma检测GSE139220差异基因。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见显式交叉验证流程。"
+      },
+      "external_validation_model": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "动物实验验证不构成独立数据集的最终模型外部验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42712911",
+    "pmcid": "PMC13550830",
+    "title": "Machine Learning, scRNA-Seq and Biological Experiments Identify Hub Genes Responsible for Ischemia-Reperfusion Injury in Steatotic Liver Allografts.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods: Analysis of Differentially Expressed Genes",
+        "quote": "All the gene sets were normalized with the “limma” package before identifying differentially expressed genes.",
+        "reason": "作者实际用limma处理并筛选差异基因。"
+      },
+      "LASSO": {
+        "section": "Materials and Methods: Screening Hub Genes by Machine Learning",
+        "quote": "Least Absolute Shrinkage and Selection Operator (LASSO) logistic regression analysis",
+        "reason": "LASSO logistic回归实际用于NAFLD和NASH背景下的核心基因筛选。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and Methods: Screening Hub Genes by Machine Learning",
+        "quote": "Support Vector Machine-Recursive Feature Elimination (SVM-RFE) analysis were performed to identify the optimal core genes",
+        "reason": "明确同时报告SVM和递归特征消除的实际使用。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and Methods: SHAP Analysis",
+        "quote": "Models were validated using 5-fold repeated cross-validation (trainControl).",
+        "reason": "多种监督模型实际进行5折重复交叉验证，并以ROC/AUC评价，故最终交叉验证评价也记为阳性。"
+      },
+      "external_validation_model": {
+        "section": "Materials and Methods > Screening Hub Genes by Machine Learning; Results > Validation Hub Genes in LIRI with NAFLD or NASH",
+        "quote": "The diagnostic capacity of the hub genes was identified by ROC curves in GSE151648 and 2 external datasets, GSE15480 and GSE23649.",
+        "reason": "QC amendment: GSE15480和GSE23649虽未参与特征筛选，但外部ROC是分别评价JUN、CCL2及五个NASH相关hub基因，未评价这些基因组成的最终模型或签名整体；SHAP监督模型仅在GSE151648内部拆分和交叉验证。因此不符合外部最终模型/签名验证定义。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "final_cv_qc_evidence": {
+      "section": "Materials and Methods > SHAP (SHapley Additive exPlanations) Analysis",
+      "quote": "Models were validated using 5-fold repeated cross-validation (trainControl). Performance was evaluated via receiver operating characteristic (ROC) curves and area under the curve (AUC) ... with the optimal model selected based on the highest AUC.",
+      "reason": "五折重复交叉验证用于多种候选监督模型的训练、ROC/AUC比较和最优模型选择；未报告选定最终模型后以其折外预测评价最终模型/签名，故cross_validation_any可为true，但最终评价应为false。"
+    },
+    "qc_reviewed": true,
+    "qc_amended": true
+  },
+  {
+    "pmid": "42597971",
+    "pmcid": "PMC13469856",
+    "title": "The Identification and Experimental Validation of Monocyte/Macrophage-Related Inflammatory Hub Genes in Ventilator-Induced Lung Injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods: Data Acquisition and Differential Expression Analysis",
+        "quote": "Differential expression analysis was conducted with the limma package using linear model fitting and empirical Bayes moderation",
+        "reason": "作者实际用limma线性模型和经验贝叶斯进行差异分析。"
+      },
+      "LASSO": {
+        "section": "Materials and methods: Machine Learning-Based Feature Gene Screening",
+        "quote": "LASSO regression was performed using the glmnet package with alpha set to 1",
+        "reason": "明确用glmnet实际拟合LASSO筛选特征。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods: Machine Learning-Based Feature Gene Screening",
+        "quote": "SVM-RFE was used to recursively remove redundant features and identify the optimal feature subset.",
+        "reason": "明确实际使用SVM-RFE递归去除特征。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods: Machine Learning-Based Feature Gene Screening",
+        "quote": "the optimal penalty parameter was selected by cross-validation",
+        "reason": "交叉验证实际用于LASSO惩罚参数选择；未见用折外预测评价最终模型，故最终评价为false。"
+      },
+      "external_validation_model": {
+        "section": "Materials and methods: Machine Learning-Based Feature Gene Screening",
+        "quote": "Because no independent external cohort was available for repeated feature stability testing",
+        "reason": "作者明确说明无独立外部队列；小鼠实验不构成外部模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42486830",
+    "pmcid": "PMC13391530",
+    "title": "[Rehmanniae radix preparata alleviates chronic kidney disease in mice through a multi-target mechanism].",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Abstract (supplied XML contains no body)",
+        "quote": "",
+        "reason": "所给XML仅含摘要；摘要报告R软件GO/KEGG富集，未见limma差异分析或线性模型使用。"
+      },
+      "LASSO": {
+        "section": "Abstract (supplied XML contains no body)",
+        "quote": "",
+        "reason": "所给XML仅含摘要；网络药理学、分子对接和动物实验流程中未见LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Abstract (supplied XML contains no body)",
+        "quote": "",
+        "reason": "所给XML仅含摘要；未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Abstract (supplied XML contains no body)",
+        "quote": "",
+        "reason": "所给XML仅含摘要；未见显式交叉验证流程。"
+      },
+      "external_validation_model": {
+        "section": "Abstract (supplied XML contains no body)",
+        "quote": "",
+        "reason": "所给XML仅含摘要；未见独立数据集评价最终模型或签名。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42382641",
+    "pmcid": "PMC13314452",
+    "title": "Hydrogen sulfide modulates gene networks in hypoxia/reoxygenation-stressed trophoblasts: insights from transcriptome profiling.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods: Quality control and data processing",
+        "quote": "",
+        "reason": "差异表达实际使用DESeq2和Wald检验，未用limma。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见显式交叉验证流程。"
+      },
+      "external_validation_model": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见独立数据集评价最终模型或签名。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42283098",
+    "pmcid": "PMC13261374",
+    "title": "Immune Infiltration-Related Genes as Potential Biomarkers and Predicted Targets for Renal Allograft Delayed Graft Function and Survival Outcome: An Integrated Machine Learning Approach and Drugs Analysis.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods 2.3. DE-IRGs Identification and External Validation",
+        "quote": "the R package “limma” was utilized to discern the positive DEGs",
+        "reason": "作者实际用limma识别GSE43974差异基因。"
+      },
+      "LASSO": {
+        "section": "Methods 2.7. Identification of DGF-Related Hub DE-IRGs by ML Methods",
+        "quote": "In the training set, tenfold cross-validated LASSO regression was conducted",
+        "reason": "训练集中实际进行LASSO并据此构建风险评分。"
+      },
+      "SVM_RFE": {
+        "section": "Methods 2.7. Identification of DGF-Related Hub DE-IRGs by ML Methods",
+        "quote": "The SVM-RFE algorithm, implemented through the “caret” R package, is a recursive feature elimination strategy.",
+        "reason": "明确通过caret实际使用SVM加权向量进行递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods 2.7. Identification of DGF-Related Hub DE-IRGs by ML Methods",
+        "quote": "tenfold cross-validated LASSO regression was conducted",
+        "reason": "存在明确10折交叉验证，自动阴性应改为阳性；其用途为LASSO调参而非最终折外评价。"
+      },
+      "external_validation_model": {
+        "section": "Methods 2.3. DE-IRGs Identification and External Validation",
+        "quote": "GSE90861 dataset was employed as an independent cohort to validate the expression patterns of DE-IRGs",
+        "reason": "独立队列只验证表达模式；DGF和生存模型均仅在各自原数据集内部划分训练/测试集，故外部模型验证改为阴性。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": true,
+    "changed_components": [
+      "cross_validation_any",
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42265766",
+    "pmcid": "PMC13249798",
+    "title": "Potential Relationship Between YTHDF3 and CFTR in Myocardial Ischemia-Reperfusion Injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods: Acquisition of Disease Targets",
+        "quote": "Differential expression analysis was performed using the limma package.",
+        "reason": "作者实际用limma进行差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "glmnet仅出现在ROC数据处理工具列表中，未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见显式交叉验证流程。"
+      },
+      "external_validation_model": {
+        "section": "Results: External Validation of Targets for MIRI",
+        "quote": "The GSE6381 dataset, which included four disease-related samples and four comparison samples, was used as a small external validation dataset.",
+        "reason": "外部数据用于CFTR/YTHDF3表达确认及探索性单基因ROC，未评价最终多基因模型或签名，故改为表达验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42249419",
+    "pmcid": "PMC13463648",
+    "title": "Identification MYD88 as a candidate molecule of sodium overload-induced cell death in myocardial ischemia-reperfusion injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods: Acquisition and preprocessing of myocardial I/R injury datasets",
+        "quote": "Differentially expressed genes (DEGs) were identified using the limma package in R",
+        "reason": "作者实际用limma识别差异基因。"
+      },
+      "LASSO": {
+        "section": "Materials and methods: Machine learning-based feature selection",
+        "quote": "For LASSO (glmnet), the penalty coefficient (lambda.1se) was determined",
+        "reason": "作者实际用glmnet拟合LASSO并筛选稳定特征。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods: Machine learning-based feature selection",
+        "quote": "For SVM (e1071), recursive feature elimination (SVM-RFE) was applied",
+        "reason": "明确使用e1071实施SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods: Machine learning-based feature selection",
+        "quote": "the penalty coefficient (lambda.1se) was determined for the Z-score standardized data through 10-fold cross-validation",
+        "reason": "10折交叉验证用于LASSO参数选择；未报告最终模型的折外评价。"
+      },
+      "external_validation_model": {
+        "section": "Materials and methods: Independent validation with external datasets",
+        "quote": "Differential expression was assessed via limma (FDR < 0.05) to confirm consistent effect direction.",
+        "reason": "GSE108940仅验证MYD88/GPR35表达方向，未评价最终模型或签名，故外部模型验证改为阴性。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": true,
+    "changed_components": [
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42238567",
+    "pmcid": "PMC13225957",
+    "title": "Integrated transcriptomic profiling of programmed cell death patterns unveils macrophage-hepatocyte crosstalk via THBS1-CD47 axis in hepatic ischemia-reperfusion injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods: Exploration of differentially expressed PCDRGs",
+        "quote": "We utilized the “limma” R package to compare DEGs",
+        "reason": "作者实际用limma比较移植前与再灌注后的差异表达。"
+      },
+      "LASSO": {
+        "section": "Results: Development of the HIRI prediction model and selection of hub DE-PCDRGs",
+        "quote": "the glmBoost+Lasso algorithm was selected for its optimal performance and minimal gene inclusion",
+        "reason": "glmBoost+Lasso组合实际拟合并形成最终HIRI预测模型。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "SVM仅为候选算法之一，未见递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods: Establishment of HIRI prediction model and selection of hub DE-PCDRGs",
+        "quote": "within a leave-one-out cross-validation (LOOCV) framework, employing 101 algorithm combinations",
+        "reason": "LOOCV实际用于101种算法组合的模型构建与AUC比较，不只是LASSO调参，故最终交叉验证评价记为阳性。"
+      },
+      "external_validation_model": {
+        "section": "Results > Identification and functional enrichment analysis of DE-PCDRGs; Materials and methods > Establishment of HIRI prediction model and selection of hub DE-PCDRGs",
+        "quote": "Differential expression analysis of the GSE151648, GSE14951, and GSE12720 datasets identified 2183 DEGs ... Following the intersection of these DEGs with 1560 PCDRGs, 25 DE-PCDRGs were identified.",
+        "reason": "QC amendment: 被称为testing sets的GSE14951和GSE12720与训练集一起用于差异分析、交集得到25个DE-PCDRGs，并进入101种算法组合的LOOCV比较；它们参与了特征筛选和模型选择，不是独立于特征选择、拟合或调参的外部验证集。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "final_cv_qc_evidence": {
+      "section": "Materials and methods > Establishment of HIRI prediction model and selection of hub DE-PCDRGs",
+      "quote": "we constructed a HIRI risk assessment model ... within a leave-one-out cross-validation (LOOCV) framework, employing 101 algorithm combinations.",
+      "reason": "LOOCV用于101种算法组合的构建、平均AUC比较及glmBoost+Lasso选择，属于模型构建和算法筛选阶段；未报告最终glmBoost+Lasso模型/签名的独立折外预测评价，不能仅凭候选模型比较记为最终CV评价阳性。"
+    },
+    "qc_reviewed": true,
+    "qc_amended": true
+  },
+  {
+    "pmid": "42216384",
+    "pmcid": "PMC13225521",
+    "title": "Common biomarkers of Alzheimer disease and postoperative delirium.",
+    "automatic": {
+      "limma": false,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际使用limma。"
+      },
+      "LASSO": {
+        "section": "Results 3.4. LASSO model construction",
+        "quote": "Using LASSO, the optimal λ value was selected to create a signature that included 23 genes",
+        "reason": "作者实际用LASSO构建23基因诊断签名。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "仅构建通用SVM模型，未见递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见明确报告的k折、留一或其他交叉验证流程。"
+      },
+      "external_validation_model": {
+        "section": "Methods 2.3. Machine learning algorithms, nomogram and decision tree analyses",
+        "quote": "We validated the LASSO model through the POD dataset GSE163943 and the AD dataset GSE63061.",
+        "reason": "GSE63061未参与AD模型开发，且用于最终LASSO/RF模型ROC评价，符合独立外部模型验证；自动阴性应改为阳性。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42133662",
+    "pmcid": "PMC13179003",
+    "title": "Integrated transcriptomic, molecular docking, and mendelian randomization analysis reveal a microbial-propionate-JUN pathway in renal ischemia-reperfusion injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods: Acquisition of renal IRI-associated genes",
+        "quote": "Differential gene expression analysis was conducted using the R package limma",
+        "reason": "两个数据集分别实际使用limma进行差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见显式交叉验证流程。"
+      },
+      "external_validation_model": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "两个数据集用于分别差异分析及取交集，并非独立评价最终模型或签名。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "42053838",
+    "pmcid": "PMC13269598",
+    "title": "Integrative Analysis Identifies PANoptosis-Associated Molecular Patterns and Immune Alterations in Rat Cerebral Ischemic-Reperfusion Injury.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods: Identification of Differentially Expressed PANoptosis-Related Genes",
+        "quote": "",
+        "reason": "差异表达实际使用DESeq2，未用limma。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "CIBERSORT的支持向量回归不等于SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见显式交叉验证流程。"
+      },
+      "external_validation_model": {
+        "section": "Results: Validation of PR-DEGs and Identification of Key PR-DEGs Using Public Datasets",
+        "quote": "we further collected three independent transcriptomic profiles of I/R model from GEO datasets",
+        "reason": "三个独立GEO数据集仅验证PR-DEG表达趋势，未评价最终模型，故外部模型验证为阴性、表达验证为阳性。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41880127",
+    "pmcid": "PMC13098034",
+    "title": "Regulation of Calcium Homeostasis by PIEZO1 Drives NETosis and Fibrosis in Bronchopulmonary Dysplasia.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods and Materials: Screening for Potential Differentially Expressed Genes Linked to NETs",
+        "quote": "The “limma” software was used to extract DEGs from the combined dataset",
+        "reason": "作者实际用limma线性模型和经验贝叶斯筛选DEG。"
+      },
+      "LASSO": {
+        "section": "Methods and Materials: Identification of Hub DEGs for BPD",
+        "quote": "The “glmnet” package was used to build a LASSO model",
+        "reason": "明确使用glmnet构建LASSO并筛选非零系数特征。"
+      },
+      "SVM_RFE": {
+        "section": "Methods and Materials: Identification of Hub DEGs for BPD",
+        "quote": "A support vector machine-recursive feature elimination (SVM-RFE) model was compared",
+        "reason": "明确使用e1071实施SVM-RFE并依据10折误判率选特征。"
+      },
+      "cross_validation_any": {
+        "section": "Methods and Materials: Identification of Hub DEGs for BPD",
+        "quote": "The “glmnet” package was used to build a LASSO model with parameter tweaking by 10-fold cross-validation",
+        "reason": "存在明确10折交叉验证，自动阴性应改为阳性；用于调参和特征选择，不是最终模型折外评价。"
+      },
+      "external_validation_model": {
+        "section": "Methods and Materials: Verification of the Identified Hub DEGs",
+        "quote": "the AUC of the hub DEGs was validated in the external testing cohort, GSE235562",
+        "reason": "GSE235562未参与合并训练，且用于最终hub-DEG模型AUC验证，自动阴性应改为阳性。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [
+      "cross_validation_any",
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-1",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41808326",
+    "pmcid": "PMC12981254",
+    "title": "Transcriptome and weighted gene co-expression network analysis identify hub genes and pathways in rat kidneys after deep hypothermic circulatory arrest.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods > Transcriptome analysis",
+        "quote": "DEGs were identified using DESeq2, limma, and edgeR",
+        "reason": "明确将limma用于差异表达筛选，Results也报告其鉴定出224个DEGs。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见明确交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Materials and methods > Comparison with other AKI models",
+        "quote": "DEGs from DHCA-AKI were compared with those from renal ischemia-reperfusion injury",
+        "reason": "其他GEO数据用于差异表达谱比较，细胞实验仅验证表达，均未评价独立队列中的最终模型。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41667805",
+    "pmcid": "PMC12960846",
+    "title": "Identification of key hub genes in spinal cord ischemia-reperfusion injury via integrated bioinformatics analysis and in vivo validation.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods > Data processing > Identification of SCII-related differentially expressed genes",
+        "quote": "Differential gene expression analysis was performed using the “limma” package in R",
+        "reason": "明确对GSE138966和GSE167274执行limma差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见明确交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Results > In vivo validation of hub genes",
+        "quote": "SCII rat models were established to validate hub gene expression",
+        "reason": "独立动物实验只验证hub gene表达，未评价最终多基因模型或签名性能。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41585220",
+    "pmcid": "PMC12825050",
+    "title": "Investigating the neuroprotective effect of heparin in improving mitochondrial function in rats with cardiac arrest cardiopulmonary resuscitation based on transcriptome sequencing.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods > Transcriptome sequencing and data analysis",
+        "quote": "Inter-group differential expression analysis was performed using R software",
+        "reason": "仅笼统报告R软件，未说明实际使用limma。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见明确交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Results > qPCR validation",
+        "quote": "",
+        "reason": "qPCR属于同批动物分子分析，未见独立队列的最终模型评价。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41535570",
+    "pmcid": "PMC12881650",
+    "title": "The role of cellular senescence-related genes in ischemia-reperfusion injury and the identification of their biomarkers.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Material and methods > Identification of differential expression analysis",
+        "quote": "IRI and control samples, were calculated using the R package limma",
+        "reason": "明确使用limma鉴定合并数据集中的DEGs。"
+      },
+      "LASSO": {
+        "section": "Material and methods > Construction of an IRI diagnostic model",
+        "quote": "we used the R package glmnet to perform LASSO regression on these 20 CSRDEGs",
+        "reason": "实际以glmnet拟合LASSO进行诊断特征筛选并构建风险评分。"
+      },
+      "SVM_RFE": {
+        "section": "Material and methods > Construction of an IRI diagnostic model",
+        "quote": "we also built an SVM model to screen the CSRDEGs",
+        "reason": "仅报告SVM筛选，未报告递归特征消除，故不计SVM-RFE。"
+      },
+      "cross_validation_any": {
+        "section": "Material and methods > Construction of an IRI diagnostic model",
+        "quote": "a tenfold cross-validation method",
+        "reason": "LASSO特征选择明确采用十折交叉验证；其用途是调参和筛选，并非最终模型的折外评价。"
+      },
+      "external_validation_model": {
+        "section": "Results > Diagnostic model validation for IRI",
+        "quote": "All of these were evaluated in the merged GEO dataset",
+        "reason": "最终模型ROC仅在合并GEO数据内评价；动物实验只验证表达，不构成外部模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": true,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41488110",
+    "pmcid": "PMC12757250",
+    "title": "Network pharmacology analysis and experimental validation elucidate the protective mechanisms of BYHWD against hypoxia/reoxygenation-induced endothelial cell injury.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "网络药理学流程中未见实际使用limma。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见明确交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "实验用于网络靶点和通路机制验证，未见独立数据集上的最终诊断或预后模型评价。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41401161",
+    "pmcid": "PMC12707633",
+    "title": "Comprehensive analysis of genes associated with necroptosis and pyroptosis in intestinal ischemia-reperfusion injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods > Differential expression analysis",
+        "quote": "This analysis was conducted using the “limma” package",
+        "reason": "明确在训练数据集GSE96733上使用limma进行差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Materials and methods > Predictive model building and validation",
+        "quote": "we constructed a classification model using strongly regularized Lasso regression",
+        "reason": "实际以四个hub genes拟合Lasso分类模型。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Results > Predictive model building and validation",
+        "quote": "Bootstrap resampling analysis (2000 iterations)",
+        "reason": "Bootstrap重采样不等同于交叉验证，未见其他明确交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Materials and methods > Predictive model building and validation",
+        "quote": "we applied this model to an external validation dataset (GSE37013)",
+        "reason": "在独立人源GSE37013中评价既定Lasso模型的ROC/AUC，符合外部模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41347019",
+    "pmcid": "PMC12672348",
+    "title": "Analysis of hub genes temporal dynamics in cardiac ischemia/reperfusion injury: a bioinformatics and experimental study.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods > Data processing of DEGs",
+        "quote": "We used the GEO2R tool to find DEGs",
+        "reason": "GEO2R以limma执行差异表达分析，且本文实际用于各时间点DEG筛选；并非仅凭另处的归一化提及判定。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见明确交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Methods > ROC curve for the diagnostic potential of hub genes; Results > Evaluating hub genes diagnostic potential",
+        "quote": "The AUC value was used to assess the diagnostic accuracy, as it reflects the true positive rate and the true negative rate of each gene.",
+        "reason": "QC amendment: GSE193997、GSE58486和GSE61592用于各hub基因的表达验证和逐基因ROC，文中明确指标针对each gene；未构建或评价最终多基因模型/签名整体的诊断性能，故不能计为外部模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": true,
+    "qc_amended": true
+  },
+  {
+    "pmid": "41234537",
+    "pmcid": "PMC12605187",
+    "title": "Identification and validation of mitochondrial-related genes in intestinal ischemia-reperfusion injury based on WGCNA and machine learning.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "2 Materials and methods > 2.1 Data used",
+        "quote": "Differential expression analysis between sham and II/R groups was conducted with the “limma” package in R",
+        "reason": "明确使用limma进行训练集差异表达分析。"
+      },
+      "LASSO": {
+        "section": "3 Results > 3.5 Machine learning approaches were applied to screen for and confirm the final hub genes",
+        "quote": "we used the Lasso algorithm to pick three potential hub genes",
+        "reason": "实际拟合Lasso并据非零标准化系数筛选诊断基因。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "2 Materials and methods > 2.5 Machine learning and identifying hub genes",
+        "quote": "the rank-ordered absolute standardized coefficients observed during cross-validation",
+        "reason": "明确在折间观察系数并选择λ.1se，属于建模阶段的交叉验证；未报告最终模型的折外评价。"
+      },
+      "external_validation_model": {
+        "section": "3 Results > 3.6 Building and evaluating the diagnostic model",
+        "quote": "the GSE37013 dataset was used to validate the prediction model’s efficacy",
+        "reason": "独立人源GSE37013用于最终五基因诊断模型评价，AUC为0.806。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41205031",
+    "pmcid": "PMC12669299",
+    "title": "LCN2 drives ferroptosis-associated ischemia-reperfusion injury after renal transplantation: integrated machine learning and in vivo validation.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods > Bioinformatics analysis > Differential expression analysis",
+        "quote": "Differentially expressed genes (DEGs) between IRI and sham groups were identified using the limma R package",
+        "reason": "明确使用limma筛选肾IRI差异表达基因。"
+      },
+      "LASSO": {
+        "section": "Results > Screening of an ischemia–reperfusion prediction model via machine learning",
+        "quote": "Lasso regression, Stepwise glm, plsRglm, Random Forest",
+        "reason": "Lasso是实际运行的113种基础及组合建模方法之一，即使最终最优模型为Stepglm加Enet，也由自动阴性改判阳性。"
+      },
+      "SVM_RFE": {
+        "section": "Methods > Bioinformatics analysis > Machine learning modeling",
+        "quote": "Support vector machine",
+        "reason": "SVM仅作为基础分类器之一，未报告递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods > Bioinformatics analysis > Machine learning modeling",
+        "quote": "The performance of each model was evaluated using cross-validation on the training set",
+        "reason": "明确在训练集交叉评价候选模型；该过程用于候选模型比较和选择，未报告最终签名的独立折外评价。"
+      },
+      "external_validation_model": {
+        "section": "Methods > Bioinformatics analysis > Machine learning modeling",
+        "quote": "The optimal model, Stepglm[both] + Enet[alpha = 0.3], was selected based on the highest ROC-AUC on the human validation set",
+        "reason": "人源验证集直接参与最优模型选择，不满足独立于拟合或调参的要求，故由自动阳性改判阴性。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": true,
+    "changed_components": [
+      "LASSO",
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41080156",
+    "pmcid": "PMC12513390",
+    "title": "Identifying Immuno-Fibrotic Roles of Lactylation-Related T Cell Hub Genes in Renal Ischemia-Reperfusion Injury: A Multi-Omics Study and Experimental Validation.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods > Differential Expression and Functional Enrichment Analysis",
+        "quote": "Differential expression analysis for microarray datasets was performed using “limma” R package",
+        "reason": "明确对微阵列数据执行limma差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Materials and Methods > Establishment of Lactylation-Related Risk Score Based on Machine Learning Algorithms",
+        "quote": "we used the least absolute shrinkage and selection operator (LASSO) to eliminate redundant genes",
+        "reason": "实际以LASSO筛选预后基因，并将其系数用于四基因移植预后风险评分。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and Methods > Establishment of Lactylation-Related Risk Score Based on Machine Learning Algorithms",
+        "quote": "The models include support vector machines (SVM)",
+        "reason": "SVM仅为八种分类器之一，未报告递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and Methods > Establishment of Lactylation-Related Risk Score Based on Machine Learning Algorithms",
+        "quote": "The model training used a ten-fold cross validation",
+        "reason": "诊断模型训练明确采用十折交叉验证；用于训练和候选模型选择，最终评价为随机测试集而非最终模型折外评价。"
+      },
+      "external_validation_model": {
+        "section": "Materials and Methods > Establishment of Lactylation-Related Risk Score Based on Machine Learning Algorithms",
+        "quote": "For external validation, we assessed the diagnostic value of hub genes in the combined microarray dataset and validated their expression in GSE53605, GSE76882, and GSE22459 datasets",
+        "reason": "独立GEO数据只验证基因表达；诊断评价在合并数据内，预后评分仅在GSE21374随机训练/测试拆分中评价，故由自动阳性改判阴性。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": true,
+    "changed_components": [
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41019433",
+    "pmcid": "PMC12461871",
+    "title": "Comprehensive analysis of aging-related genes and immune infiltration landscape in ischemic cardiomyopathy.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods > Determination of DEGs and ARDEGs",
+        "quote": "GEO2R, an online tool, was employed to screen DEGs",
+        "reason": "GEO2R以limma执行差异表达分析，本文实际用于GSE116250的DEG筛选，故由自动阴性改判阳性。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见明确交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Materials and methods > Nomogram establishment",
+        "quote": "To evaluate the diagnostic capability of the ARDEGs with an AUC value ≥0.70 in both GSE116250 and GSE1145, a diagnostic nomogram was constructed",
+        "reason": "GSE1145参与三基因入模筛选，因此不是独立于特征选择的最终模型验证集，故由自动阳性改判阴性。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [
+      "limma",
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "41007677",
+    "pmcid": "PMC12467397",
+    "title": "Identification of Pyroptosis-Related Genes and Immune Landscape in Myocardial Ischemia-Reperfusion Injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "2. Materials and Methods > 2.2. Identification of DEGs and Differential Expression PRGs",
+        "quote": "Differentially expressed genes (DEGs) between the control and MI/RI groups were identified using the “Limma” package",
+        "reason": "明确使用limma鉴定MI/RI差异表达基因。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见SVM递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见明确交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "3. Results > 3.6. Validation of Differentially Expressed PRGs in External Dataset",
+        "quote": "The validation of the expression trends in the seven key PRGs was conducted using the GSE4105 dataset",
+        "reason": "GSE4105仅确认七个关键基因的表达趋势，未评价最终模型或签名性能，故由自动阳性改判阴性。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40918984",
+    "pmcid": "PMC12411446",
+    "title": "Exploring ischemic stroke based on the ferroptosis perspective: ECH1 may serve as a new biomarker and therapeutic target.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "5 Materials and methods > 5.3 Differential gene analysis of the ferroptosis gene set",
+        "quote": "The Limma package was used to analyze the differentially expressed genes",
+        "reason": "明确使用limma进行铁死亡基因集差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Methods/Results",
+        "quote": "",
+        "reason": "未见实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "2 Results > 2.2 Identification and validation of hub genes in ischemic stroke by support vector machine and random forest algorithms",
+        "quote": "we employed support vector machine (SVM) and random forest (RF) algorithms with recursive feature elimination (RFE)",
+        "reason": "同时明确报告SVM与RFE用于诊断特征筛选，符合SVM-RFE。"
+      },
+      "cross_validation_any": {
+        "section": "2 Results > 2.2 Identification and validation of hub genes in ischemic stroke by support vector machine and random forest algorithms",
+        "quote": "Model optimization was performed using 10-fold cross-validation",
+        "reason": "RFE特征数量优化明确使用十折交叉验证；最终ROC在训练及随机留出集合上评价，并非最终模型折外评价。"
+      },
+      "external_validation_model": {
+        "section": "5 Materials and methods > 5.4 Construction of training and validation cohorts via stratified random sampling",
+        "quote": "A stratified random sampling approach was employed to allocate 70% and 30% of the dataset to the training and validation subsets",
+        "reason": "所谓独立test cohort来自同一合并数据集的70/30分层随机拆分，属于内部留出验证，故由自动阳性改判阴性。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": true,
+    "changed_components": [
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-2",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40869116",
+    "pmcid": "PMC12386635",
+    "title": "Neutrophil Gelatinase-Associated Lipocalin: A Shared Early Biomarker of Remote Organ Dysfunction in Blast-Induced Extremity Trauma.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "差异表达分析未报告使用limma。"
+      },
+      "LASSO": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告SVM结合递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Results—Systemic and Cross-Organ NGAL Responses",
+        "quote": "To validate gene–protein correlation, the tissue NGAL protein levels were quantified",
+        "reason": "仅为本研究动物样本的基因-蛋白验证，无独立数据集上的最终模型性能评估。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40861465",
+    "pmcid": "PMC12370656",
+    "title": "Network pharmacology to explore the novel anti-inflammatory mechanism of naringenin in intestinal ischemia/reperfusion injury.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "网络药理学与实验流程未使用limma。"
+      },
+      "LASSO": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告SVM-RFE特征筛选。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Results—Nar reduced inflammation induced by intestinal IRI in vivo and in vitro",
+        "quote": "we further assessed the expression of PTGS2 and STAT3",
+        "reason": "实验表达验证不属于独立数据集上的模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40778222",
+    "pmcid": "PMC12328142",
+    "title": "A bioinformatics analysis of the correlation between hepatic ischemia-reperfusion injury and postoperative cognitive dysfunction.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods—Differential analysis of HIRI-related genes and mapping of volcanoes",
+        "quote": "subjected to differential analysis of gene expression data before and after liver reperfusion using the GEO2R online tool",
+        "reason": "GEO2R的差异表达流程由limma执行，作者将其用于GSE202565实际分析；自动标记漏报，故改为阳性。"
+      },
+      "LASSO": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告SVM结合递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Materials and methods—Initial validation of the hub gene; Results—Initial validation of the hub gene",
+        "quote": "We selected the dataset GSE112713 from the GEO database for initial validation of the previously screened hub genes.",
+        "reason": "GSE112713仅用于差异表达及基因重叠验证，未评估最终模型性能，故外部模型验证仍为阴性。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [
+      "limma"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40703433",
+    "pmcid": "PMC12283725",
+    "title": "Identification of mitochondria-related genes associated with anesthetics in patients undergoing off-pump coronary artery bypass grafting surgery.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods—Differential expression analysis",
+        "quote": "Using the limma package (version 3.56.2) in R language",
+        "reason": "明确用limma识别不同麻醉暴露组的DEGs。"
+      },
+      "LASSO": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告SVM-RFE特征筛选。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Results—Identification of hub DE-Mito-RGs",
+        "quote": "we constructed the ROC curve of logistic regression",
+        "reason": "ROC仍在同一GSE4386数据集内完成，无独立队列模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40692585",
+    "pmcid": "PMC12278950",
+    "title": "Identification of Ferroptosis-Related Genes in Patients with Renal Ischemia-Reperfusion Injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods—Screening of DEGs",
+        "quote": "The R package limma was used for DEG analysis.",
+        "reason": "明确使用limma开展差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告SVM-RFE特征筛选。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Materials and Methods—Data Source; Results—PPI Network and Hub Genes Identification",
+        "quote": "GSE43974 was downloaded from GEO, and we compared IRI patients with controls",
+        "reason": "差异分析和ROC均基于GSE43974；动物qPCR不是独立数据集上的最终模型性能验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40688775",
+    "pmcid": "PMC12207303",
+    "title": "Key immune regulators in retinal ischemia-reperfusion injury via RNA sequencing.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods—Identification of Differentially Expressed Genes and Functional Enrichment Analysis",
+        "quote": "The differentially expressed genes (DEGs) between IR group and control group were analyzed using DESeq2 (v1.42.0).",
+        "reason": "实际差异表达工具为DESeq2而非limma。"
+      },
+      "LASSO": {
+        "section": "Methods; Results",
+        "quote": "",
+        "reason": "WGCNA、PPI及CytoHubba筛选不构成LASSO，未报告LASSO拟合。"
+      },
+      "SVM_RFE": {
+        "section": "Methods; Results",
+        "quote": "",
+        "reason": "未报告SVM结合递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Results—qRT-PCR Confirm Expression of Irf7 and Tap1 in RIRI",
+        "quote": "The qRT-PCR validation results showed that both Irf7 and Tap1 were significantly upregulated",
+        "reason": "仅为新动物样本的表达验证，无最终模型或独立数据集性能评估。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40536592",
+    "pmcid": "PMC12433375",
+    "title": "VISTA Alleviates Microglia-Mediated Neuroinflammation After Cerebral Ischemia-Reperfusion Injury via Regulating ACOD1/Itaconic Acid Metabolism.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods—Differential Expression Analysis and Enrichment Analysis",
+        "quote": "The limma package was utilized to obtain differentially expressed genes (DEGs)",
+        "reason": "明确将limma用于GEO及转录组数据的差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告SVM-RFE特征筛选。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Results—Identification of Differentially Expressed Immune Checkpoint Genes",
+        "quote": "GSE77986 contained genes expression data from microglia",
+        "reason": "仅有一个发现数据集及自有实验，未进行独立最终模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40524966",
+    "pmcid": "PMC12169005",
+    "title": "Integrating Network Pharmacology and in vivo Validation to Explore the Mechanisms of Buyang Huanwu Decoction in Myocardial Ischemia-Reperfusion Injury.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "网络药理学和动物实验流程未使用limma。"
+      },
+      "LASSO": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告SVM-RFE特征筛选。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and Methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Materials and Methods—In vivo Experiment Validation",
+        "quote": "randomly assigned to sham, MI/RI, and MI/RI + BYHWD groups",
+        "reason": "动物机制验证不属于独立数据集上的最终模型性能验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40510478",
+    "pmcid": "PMC12159077",
+    "title": "Comprehensive bioinformatics analysis and experimental verification identify mitochondrial gene Dgat2 as a novel therapeutic biomarker for myocardial ischemia-reperfusion.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods—Identification of differentially expressed genes",
+        "quote": "DEGs from the dataset were obtained with R package “limma” as implemented by Sangerbox",
+        "reason": "明确通过Sangerbox实际使用limma筛选DEGs。"
+      },
+      "LASSO": {
+        "section": "Materials and methods—Machine learning",
+        "quote": "We filtered down the candidate biomarkers using the Random Forest (RF) technique",
+        "reason": "机器学习实际为随机森林，未报告LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告SVM结合递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Results—Experimental validations of hub MitoDEG expression in MI/R mouse",
+        "quote": "analysis of an independent dataset (GSE61592) confirmed this differential expression pattern",
+        "reason": "GSE61592仅确认Dgat2差异表达，未评估最终模型性能。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40510362",
+    "pmcid": "PMC12158706",
+    "title": "Identification of diagnostic genes for myocardial ischemia reperfusion injury associated with metabolic syndrome through the integration of bioinformatics analysis, molecular docking and experimental validation.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methodology—Differential expression analysis",
+        "quote": "Differential expression analysis of genes (DEGs) was performed using the limma package.",
+        "reason": "明确使用limma筛选MIRI及MetS差异基因。"
+      },
+      "LASSO": {
+        "section": "Methodology—Machine learning",
+        "quote": "Gene expression data was filtered using the Least Absolute Shrinkage and Selection Operator (LASSO) method.",
+        "reason": "实际以LASSO进行特征筛选并用于诊断模型构建。"
+      },
+      "SVM_RFE": {
+        "section": "Methodology—Machine learning",
+        "quote": "the Support Vector Machine-Recursive Feature Elimination (SVM-RFE) method was used to further refine the selected genes.",
+        "reason": "明确实际使用SVM-RFE进一步筛选基因。"
+      },
+      "cross_validation_any": {
+        "section": "Results—Construction of the MIRI diagnostic model and validation of its performance",
+        "quote": "the optimal regularization parameter was determined through cross-validation",
+        "reason": "交叉验证用于LASSO正则参数选择，属于实际调参；自动标记漏报，故改为阳性，但不是最终模型的折外评估。"
+      },
+      "external_validation_model": {
+        "section": "Methodology—The construction of nomogram; Results—Construction of the MIRI diagnostic model and validation of its performance",
+        "quote": "validation cohort (GSE108940 and GSE160516) … The combined ROC curve of Dak, Gtf3c5, Kcnmb1, and Traf1 reached an AUC of 1",
+        "reason": "独立验证数据集中对最终基因组合进行了ROC评估，符合外部模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [
+      "cross_validation_any"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40491449",
+    "pmcid": "PMC12146356",
+    "title": "Identification of autophagy-related genes in intestinal ischemia-reperfusion injury and their role in immune infiltration.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods—Data source and processing",
+        "quote": "The R software package “limma” was utilized to analyze the differentially expressed genes (DEGs)",
+        "reason": "明确用limma分析GSE96733的差异表达。"
+      },
+      "LASSO": {
+        "section": "Materials and methods—Machine learning and identifying hub genes",
+        "quote": "the least absolute shrinkage and selection operator (Lasso) algorithm … was initially adopted",
+        "reason": "实际以glmnet拟合LASSO筛选诊断基因。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "随机森林不是SVM-RFE，未报告支持向量机递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods—Machine learning and identifying hub genes; Results—Machine learning screened hub genes",
+        "quote": "",
+        "reason": "虽实际使用LASSO和随机森林，但正文未报告k-fold、留一法或其他显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Results—Construction and verification of the diagnostic model",
+        "quote": "The efficiency of the predictive model was further validated using the GSE37013 dataset, which yielded an AUC value of 0.857",
+        "reason": "独立GSE37013上评估了最终预测模型AUC，符合外部模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40425614",
+    "pmcid": "PMC12117116",
+    "title": "Identifying shared hub genes in LIRI and MASLD through bioinformatics analysis and machine learning.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods—Identification of differentially expressed genes",
+        "quote": "We used the “LIMMA” package in R to identify DEGs.",
+        "reason": "明确使用limma识别LIRI及MASLD差异基因。"
+      },
+      "LASSO": {
+        "section": "Materials and methods—Machine learning",
+        "quote": "We applied LASSO regression using “glmnet” in R package",
+        "reason": "实际使用glmnet拟合LASSO并筛选共同关键基因。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods—Machine learning",
+        "quote": "the R package e1071 was used to conduct SVM learning",
+        "reason": "仅报告SVM学习及顶部基因提取，未报告递归特征消除，故SVM-RFE为阴性。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods—Machine learning",
+        "quote": "optimized the model through five-fold cross-validation",
+        "reason": "五折交叉验证用于LASSO优化，属于实际调参，不是最终模型的折外评估。"
+      },
+      "external_validation_model": {
+        "section": "Results > Expression changes and functional verification of CCL2 and ADRB2 in LIRI and MASLD",
+        "quote": "Moreover, the ROC curves indicated that CCL2 and ADRB2 have good diagnostic effects on LIRI.",
+        "reason": "QC amendment: 新增GSE15480仅分别验证CCL2和ADRB2的表达及单基因诊断ROC；前文也是分别报告两个基因的AUC，未建立或评价二基因最终组合模型/签名，因此不满足最终模型/签名的外部评价要求。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": true,
+    "qc_amended": true
+  },
+  {
+    "pmid": "40417694",
+    "pmcid": "PMC12098571",
+    "title": "Integrated transcriptomic and immune profiling reveals crucial molecular pathways and hub genes associated with postoperative delirium in elderly patients.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods—Differential expression analysis",
+        "quote": "DEGs between POD and normal samples were identified using the “limma” package in R",
+        "reason": "明确使用limma识别POD差异表达基因。"
+      },
+      "LASSO": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告实际拟合LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告SVM-RFE特征筛选。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告任何显式交叉验证程序。"
+      },
+      "external_validation_model": {
+        "section": "Discussion—limitations",
+        "quote": "The analysis was limited to just one dataset (GSE163943)",
+        "reason": "仅使用一个数据集；GSE174367仅作为未来验证建议，未实际开展外部验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40416982",
+    "pmcid": "PMC12098047",
+    "title": "Identification of key genes and immune infiltration mechanisms in limb ischemia-reperfusion injury: a bioinformatics and experimental study.",
+    "automatic": {
+      "limma": false,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods—Identification of differentially expressed genes",
+        "quote": "differential expression analysis was performed with a filter of |logFC| > 1 and adj.P < 0.05",
+        "reason": "Methods和Results未指明实际使用limma，不能仅由差异分析推断。"
+      },
+      "LASSO": {
+        "section": "Materials and methods—Machine learning for key gene selection",
+        "quote": "Two machine learning methods, Lasso regression and random forest, were used to identify key genes in IRI.",
+        "reason": "实际使用LASSO回归进行关键基因筛选。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods; Results",
+        "quote": "",
+        "reason": "未报告SVM结合递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Results—Machine learning for IRI key gene selection",
+        "quote": "Through Lasso regression, 10-fold cross-validation was performed to obtain IRI characteristic genes",
+        "reason": "10折交叉验证用于特征选择，属于实际交叉验证，但不是最终模型的折外性能评估。"
+      },
+      "external_validation_model": {
+        "section": "Results—Experimental validation in rat limb IRI model",
+        "quote": "RT-qPCR confirmed WNT5A, PLCG, ITPR1, and CAMK2A upregulation",
+        "reason": "大鼠实验仅验证关键基因表达及机制，未在独立数据集上评估最终模型性能。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-3",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40297546",
+    "pmcid": "PMC12036607",
+    "title": "Identification of Hub Genes for Dexmedetomidine Alleviation of Limb Ischemia-Reperfusion-Induced Lung Injury in Rats by Transcriptomic.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods > Identification of Differentially Expressed Genes (DEGs)",
+        "quote": "the data were standardised using the median ratio method of the DESeq2 software package",
+        "reason": "差异表达实际使用DESeq2，未见limma实际使用。"
+      },
+      "LASSO": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见LASSO拟合或用于特征筛选。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见支持向量机递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见任何阶段的显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Results > PCR Verification Result",
+        "quote": "mRNA expression analysis indicated that Tars1, Atf4, Ep300, Sphk1, and Mmp9 were significantly upregulated",
+        "reason": "为实验表达验证，无独立数据集上的最终模型或特征签名评估。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40212808",
+    "pmcid": "PMC11980807",
+    "title": "Network expression analysis identifies and experimentally validates the involvement of Fosb in acute kidney injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "MATERIALS AND METHODS > Data processing and identification of DEGs",
+        "quote": "subjected to differential expression analysis via Limma R package",
+        "reason": "明确将limma用于多个GEO数据集差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见LASSO拟合或用于特征筛选。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见支持向量机递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见任何阶段的显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "RESULTS > Differential gene identification for AKI",
+        "quote": "Fosb gene expression was found to be significantly upregulated in proximal tubular segment 3 (PTS3) cells after AKI by the GSE139107 dataset",
+        "reason": "GSE139107支持独立数据集中的基因表达确认，但未评估最终模型或特征签名。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40160318",
+    "pmcid": "PMC11949969",
+    "title": "Identification of biomarkers associated with programmed cell death in liver ischemia-reperfusion injury: insights from machine learning frameworks and molecular docking in multiple cohorts.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods > Analysis of differences between LIRI and normal samples",
+        "quote": "Using the ‘limma’ software, the criteria for detecting differentially expressed genes",
+        "reason": "明确使用limma检测LIRI与正常样本的差异表达基因。"
+      },
+      "LASSO": {
+        "section": "Results > Selection of characteristic genes via machine learning algorithms",
+        "quote": "the Lasso + XGBoost model is chosen as the final prediction model",
+        "reason": "LASSO实际用于最终诊断模型构建，而非仅被提及。"
+      },
+      "SVM_RFE": {
+        "section": "Methods > Using machine learning to screen characteristic genes",
+        "quote": "12 machine learning methods (Lasso, Ridge, Stepglm, XGBoost, Random Forest, Enet, plsRglm, GBM, Naïve Bayes, LDA, glmBoost, and SVM)",
+        "reason": "仅报告一般SVM算法，未报告递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "训练集与外部测试集及113种算法组合不构成交叉验证，未见显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Methods > Using machine learning to screen characteristic genes",
+        "quote": "Three datasets were then used as external test datasets to validate the model’s performance.",
+        "reason": "三个未参与训练的独立数据集用于最终模型性能测试；结果亦报告训练集和三个验证集的AUC。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40091022",
+    "pmcid": "PMC11912741",
+    "title": "Bioinformatics identification and validation of pyroptosis-related gene for ischemic stroke.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Material methods > Functional enrichment analysis",
+        "quote": "subjected to Gene Set Variation Analysis (GSVA) using the GSVA package ... and limma package",
+        "reason": "实际将limma用于GSVA差异通路分析，属于报告工作流中的线性模型分析；基因DEG另用DESeq2。"
+      },
+      "LASSO": {
+        "section": "Material methods > One-way logistic regression analysis and LASSO regression to construct models",
+        "quote": "We used the R package glmnet ... for LASSO regression ... to further screen the influencing factors and construct the model.",
+        "reason": "实际拟合LASSO并用于风险模型特征筛选与构建。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见支持向量机递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Results > Risk modeling based on PRDEGs",
+        "quote": "followed by 10-fold cross-validation and minimum criterion and feature selection using the LASSO regression model",
+        "reason": "自动标记漏检：结果明确报告LASSO的10折交叉验证；其用途为调参和特征选择，不是最终模型的折外评估。"
+      },
+      "external_validation_model": {
+        "section": "Results > Risk modeling based on PRDEGs",
+        "quote": "The GSE137482 was used to validate the prognostic risk model by calculating the risk score, constructing the ROC curve",
+        "reason": "独立GSE137482用于最终风险评分模型及ROC性能验证。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [
+      "cross_validation_any"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "40034711",
+    "pmcid": "PMC11872941",
+    "title": "Comprehensive analysis of immunogenic cell death-related genes in liver ischemia-reperfusion injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods > Identification of differentially expressed genes",
+        "quote": "Differential gene expression analysis was performed using the ‘limma’ R package.",
+        "reason": "明确使用limma进行差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Materials and methods > ICD-related model construction based on machine learning algorithms",
+        "quote": "Random Forest (RF), XGBoost (XGB), Support Vector Machine (SVM), and Generalized Linear Models (GLM)",
+        "reason": "实际建模算法中不含LASSO。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and methods > ICD-related model construction based on machine learning algorithms",
+        "quote": "Support Vector Machine (SVM)",
+        "reason": "仅使用一般SVM建模，未报告递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见任何阶段的显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Materials and methods > Nomogram construction and validation",
+        "quote": "constructed the RF-nomogram and SVM-nomogram in the training dataset GSE151648 and verified the accuracy in the validation datasets GSE12720 and GSE23649",
+        "reason": "独立数据集用于最终RF/SVM列线图模型及组成基因的ROC验证，符合模型外部验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "39957706",
+    "pmcid": "PMC11831195",
+    "title": "Panaxadiol Attenuates Neuronal Oxidative Stress and Apoptosis in Cerebral Ischemia/Reperfusion Injury via Regulation of the JAK3/STAT3/HIF-1α Signaling Pathway.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods and Materials > Network Pharmacology Analysis > Prediction of CIS-Associated Targets",
+        "quote": "differential expression gene analysis was performed using ‘limma’ R package",
+        "reason": "明确使用limma分析GSE30655差异表达基因。"
+      },
+      "LASSO": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见LASSO拟合或用于特征筛选。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见支持向量机递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见任何阶段的显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "仅见GSE30655分析及动物、细胞实验，未见独立数据集上的最终模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "39944356",
+    "pmcid": "PMC11814456",
+    "title": "Based on bioinformatics, SESN2 negatively regulates ferroptosis induced by ischemia reperfusion via the System Xc-/GPX4 pathway.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "2 Materials and methods > 2.4 Bioinformatics > 2.4.1 Differential expression analysis",
+        "quote": "Differential expression analysis was performed using DESeq2",
+        "reason": "差异表达实际使用DESeq2，未见limma实际使用。"
+      },
+      "LASSO": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见LASSO拟合或用于特征筛选。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见支持向量机递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见任何阶段的显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "3 Results > 3.3 Nine ferroptosis-related DEGs and six hub genes were obtained",
+        "quote": "their mRNA expression levels were verified by RT-qPCR",
+        "reason": "为自身样本的实验表达验证，无独立数据集上的最终模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "39920300",
+    "pmcid": "PMC11806044",
+    "title": "Ankrd1 as a potential biomarker for the transition from acute kidney injury to chronic kidney disease.",
+    "automatic": {
+      "limma": false,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods > Trajectory analysis and differential expression analysis",
+        "quote": "we performed a joint analysis using the edgeR and DESeq2 algorithms",
+        "reason": "差异分析使用edgeR和DESeq2，未见limma实际使用。"
+      },
+      "LASSO": {
+        "section": "Methods > Machine algorithm evaluation and screening for hub genes",
+        "quote": "five machine learning algorithms, namely Random Forest-Recursive Feature Elimination (RF-RFE), Least Absolute Shrinkage and Selection Operator (LASSO)",
+        "reason": "LASSO作为五种实际训练的分类算法之一用于hub基因筛选，尽管最终优选RF-RFE。"
+      },
+      "SVM_RFE": {
+        "section": "Methods > Machine algorithm evaluation and screening for hub genes",
+        "quote": "a 10-fold cross-validation approach using the randomForest R package was employed to construct the Random Forest-Recursive Feature Elimination (RF-RFE) algorithm",
+        "reason": "自动标记误将RF-RFE与单独的SVM合并：递归特征消除使用随机森林而非SVM，不符合SVM-RFE定义。"
+      },
+      "cross_validation_any": {
+        "section": "Methods > Machine algorithm evaluation and screening for hub genes",
+        "quote": "a 10-fold cross-validation approach ... was employed to construct the ... RF-RFE algorithm",
+        "reason": "RF-RFE构建中明确使用10折交叉验证；用途为特征筛选和模型构建，不是最终模型的折外评估。"
+      },
+      "external_validation_model": {
+        "section": "Methods > Data collection and snRNA-seq dataset clustering",
+        "quote": "To validate the expression levels of hub genes ... we selected the external bulk RNA-seq dataset GSE98622",
+        "reason": "独立GSE98622仅验证Ankrd1和Sema5a表达动态，未评估最终模型或特征签名。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": true,
+    "changed_components": [
+      "SVM_RFE"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "39902039",
+    "pmcid": "PMC11788141",
+    "title": "Inflammatory biomarkers and therapeutic potential of milk exosome-mediated CCL7 siRNA in murine intestinal ischemia-reperfusion injury.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods > Transcriptomic data processing and differential gene analysis",
+        "quote": "Differential expression analysis was executed using the ‘limma’ package",
+        "reason": "明确使用limma进行转录组差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Results > Screening and clinical predictive analysis for IRI patients",
+        "quote": "Lasso regression analysis was performed on 38 core genes ... 6 feature genes were obtained",
+        "reason": "实际拟合LASSO并筛选特征基因。"
+      },
+      "SVM_RFE": {
+        "section": "Results > Screening and clinical predictive analysis for IRI patients",
+        "quote": "the SVM-RFE algorithm retained 11 feature genes",
+        "reason": "明确使用SVM-RFE进行特征筛选。"
+      },
+      "cross_validation_any": {
+        "section": "Results > Screening and clinical predictive analysis for IRI patients (Figure 4 caption)",
+        "quote": "6-fold cross-validation for optimal tuning parameter (λ) selection using LASSO ... 5-fold cross-validation ... using ... SVM-RFE",
+        "reason": "LASSO调参和SVM-RFE特征选择均使用交叉验证；未报告最终模型的折外预测评估。"
+      },
+      "external_validation_model": {
+        "section": "Results > Validation of biomarker expression",
+        "quote": "We validated the expression in mouse tissue samples using RT-qPCR.",
+        "reason": "自动标记误报：实际为动物组织表达验证和治疗验证队列，未见独立数据集对最终诊断模型或特征签名的性能评估。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [
+      "external_validation_model"
+    ],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": true,
+    "qc_amended": false
+  },
+  {
+    "pmid": "39798044",
+    "pmcid": "PMC11953102",
+    "title": "Identifying Pyroptosis-Hub Genes and Inflammation Cell Type-Related Genes in Ischemic Stroke.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": false,
+      "cross_validation_any": true,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods > Differential Expression Analysis of PRGs",
+        "quote": "The R package limma was employed for the differential analysis of genes",
+        "reason": "明确使用limma进行MCAO与对照的差异表达分析。"
+      },
+      "LASSO": {
+        "section": "Results > MCAO Diagnostic Model",
+        "quote": "A LASSO regression analysis based on these genes yielded the final MCAO diagnostic model",
+        "reason": "LASSO实际用于最终诊断模型构建。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and Methods > Construction of Middle Cerebral Artery Occlusion Diagnostic Model",
+        "quote": "an SVM model was constructed using the Support Vector Machine (SVM) algorithm",
+        "reason": "报告一般SVM及最佳基因数量，但未明确递归特征消除或明确的SVM-RFE实现。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and Methods > Construction of Middle Cerebral Artery Occlusion Diagnostic Model",
+        "quote": "We adopted a ten-fold cross-validation strategy of k = 10",
+        "reason": "模型构建和基因组合选择中明确采用10折交叉验证；最终验证仍在合并数据集上进行，未报告折外最终评估。"
+      },
+      "external_validation_model": {
+        "section": "Materials and Methods > Validation of Middle Cerebral Artery Occlusion Diagnostic Model",
+        "quote": "assess the diagnostic performance of PRhubGs in the integrated GEO dataset",
+        "reason": "三个GEO数据集先合并并用于建模，随后仍在同一合并数据集评估，无独立模型验证集。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "39794696",
+    "pmcid": "PMC11724544",
+    "title": "Bioinformatics analysis of ferroptosis-related hub genes and immunoinfiltration in myocardial ischemia/reperfusion following heart transplantation.",
+    "automatic": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": false,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and methods > Identification of ferroptosis-related differentially expressed genes (FRDEGs)",
+        "quote": "The gene expression matrix of GSE50884 dataset were screened and identified according to GEO2R",
+        "reason": "文章仅报告使用GEO2R网页程序，未报告作者实际使用R/Bioconductor limma包。"
+      },
+      "LASSO": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见LASSO拟合或用于特征筛选。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见支持向量机递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见任何阶段的显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "仅分析GSE50884，未见独立数据集上的最终模型或特征签名验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "39715172",
+    "pmcid": "PMC11666032",
+    "title": "Unveiling the intricate interplay: Exploring biological bridges between renal ischemia-reperfusion injury and T cell-mediated immune rejection in kidney transplantation.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "Methods > Identification of Differentially Expressed Genes (DEGs)",
+        "quote": "The R software ... ‘limma’ package was used to identify ... DEGs",
+        "reason": "明确使用limma识别差异表达基因。"
+      },
+      "LASSO": {
+        "section": "Results > Machine learning to screen hub genes",
+        "quote": "LASSO regression model analysis screened 13 genes",
+        "reason": "实际使用LASSO筛选hub基因。"
+      },
+      "SVM_RFE": {
+        "section": "Methods > Screening of hub genes",
+        "quote": "SVM-RFE analysis was performed with the ‘e1071’ package.",
+        "reason": "明确报告SVM-RFE及其实现包，结果筛得九基因模型。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见任何阶段的显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Results > Validation of hub genes",
+        "quote": "The expression of the hub genes GBP1 and CD69 was verified in the GSE129166 dataset.",
+        "reason": "GSE129166仅确认基因表达，GSE21374仅按单基因表达分组进行生存分析，均未验证最终模型或特征签名。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": true,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  },
+  {
+    "pmid": "39583859",
+    "pmcid": "PMC11583769",
+    "title": "Exploring Cuproptosis-Related Genes and Diagnostic Models in Renal Ischemia-Reperfusion Injury Using Bioinformatics, Machine Learning, and Experimental Validation.",
+    "automatic": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": true,
+      "SVM_RFE": true,
+      "cross_validation_any": true,
+      "external_validation_model": true
+    },
+    "evidence": {
+      "limma": {
+        "section": "Materials and Methods > Differential Analysis and Visualization of CRGs in RIRI",
+        "quote": "Using R language and associated packages (limma, pheatmap, reshape2, ggpubr), the gene expression data for the CRGs were analyzed.",
+        "reason": "limma在CRG差异表达筛选流程中实际使用，包括avereps处理；差异筛选计入本组件。"
+      },
+      "LASSO": {
+        "section": "Materials and Methods > LASSO Regression and SVM-RFE Analysis",
+        "quote": "LASSO regression analysis was conducted using the glmnet package in R",
+        "reason": "实际拟合LASSO并提取特征基因及模型系数。"
+      },
+      "SVM_RFE": {
+        "section": "Materials and Methods > LASSO Regression and SVM-RFE Analysis",
+        "quote": "Feature selection ... was performed using the e1071 package and the svmRFE function in R",
+        "reason": "明确使用SVM-RFE及svmRFE实现进行特征选择和排序。"
+      },
+      "cross_validation_any": {
+        "section": "Materials and Methods > Machine Learning",
+        "quote": "All models were trained using repeated cross-validation methods to evaluate performance.",
+        "reason": "除LASSO和SVM-RFE的10折交叉验证外，RF、SVM和XGBoost候选最终模型还以重复交叉验证评估性能，故最终评估标记为真。"
+      },
+      "external_validation_model": {
+        "section": "Result > Construction of the RIRI Cuproptosis Marker Gene Model (CMGM)",
+        "quote": "the model achieved an AUC of 0.741 ... in the GSE30718 dataset ... and an AUC of 0.834 ... in the GSE13906 dataset",
+        "reason": "独立GSE30718和GSE139061用于最终CMGM及五基因SVM模型的ROC性能验证。"
+      }
+    },
+    "cross_validation_final_evaluation": false,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "final_cv_qc_evidence": {
+      "section": "Materials and Methods > Machine Learning; Result > Establishment of the 5 Hub-Gene SVM Model from RIRI Module-Associated Genes and CRDEGs-Related Clusters",
+      "quote": "All models were trained using repeated cross-validation methods to evaluate performance. ROC curves were generated using the pROC package to compare the discriminative ability of different models.",
+      "reason": "重复交叉验证用于RF、SVM和XGBoost候选模型的训练与相互比较，随后据ROC等选择SVM；文中未明确报告最终五基因SVM模型的折外预测或交叉验证评价，外部ROC不等同于最终CV评价，故应改为false。"
+    },
+    "qc_reviewed": true,
+    "qc_amended": true
+  },
+  {
+    "pmid": "39568660",
+    "pmcid": "PMC11578662",
+    "title": "Tanshinone IIA Protects Ischemia/Reperfusion-Induced Cardiomyocyte Injury by Inhibiting the HAS2/FGF9 Axis.",
+    "automatic": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "manual": {
+      "limma": true,
+      "LASSO": false,
+      "SVM_RFE": false,
+      "cross_validation_any": false,
+      "external_validation_model": false
+    },
+    "evidence": {
+      "limma": {
+        "section": "2. Materials and Methods > 2.1. Analyzing in the GSE23561 Microarray Dataset for Differentially Expressed Genes",
+        "quote": "Differential gene expression analysis was performed ... using the ‘Limma’ package in R.",
+        "reason": "明确使用limma分析GSE23561差异表达。"
+      },
+      "LASSO": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见LASSO拟合或用于特征筛选。"
+      },
+      "SVM_RFE": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见支持向量机递归特征消除。"
+      },
+      "cross_validation_any": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "未见任何阶段的显式交叉验证。"
+      },
+      "external_validation_model": {
+        "section": "Methods/Results review",
+        "quote": "",
+        "reason": "仅见GSE23561分析及细胞实验，未见独立数据集上的最终模型验证。"
+      }
+    },
+    "cross_validation_final_evaluation": null,
+    "expression_only_validation": false,
+    "changed_components": [],
+    "audit_status": "complete",
+    "auditor": "component-audit-4",
+    "qc_reviewed": false,
+    "qc_amended": false
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "file": ".\\paired_oof_common_seed_v2\\null_GSE15480_paired_oof_1000.json",
+  "n_samples": 24,
+  "n_perm": 1000,
+  "pipeline_sha256": "595560564b659ab1ebf6fa3e8c7c34cb58084448e78e26c82ceec95180f8d804",
+  "best_raw": {
+    "median": 1.0,
+    "q95": 1.0,
+    "max": 1.0,
+    "n_valid": 1000,
+    "b": 1000,
+    "p": 1.0
+  },
+  "best_flip": {
+    "median": 1.0,
+    "q95": 1.0,
+    "max": 1.0,
+    "n_valid": 1000,
+    "b": 1000,
+    "p": 1.0
+  },
+  "single_raw": {
+    "median": 1.0,
+    "q95": 1.0,
+    "max": 1.0,
+    "n_valid": 1000,
+    "b": 969,
+    "p": 0.9690309690309691
+  },
+  "single_flip": {
+    "median": 1.0,
+    "q95": 1.0,
+    "max": 1.0,
+    "n_valid": 1000,
+    "b": 969,
+    "p": 0.9690309690309691
+  },
+  "status": "PASS"
+}

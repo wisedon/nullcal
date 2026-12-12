@@ -1,0 +1,128 @@
+{
+  "release": "NULLCAL reproducibility release v1.0.0",
+  "protocol": "paired-oof-common-seed-v2",
+  "all_passed": true,
+  "check_count": 27,
+  "payload_files": 224,
+  "payload_bytes": 382307074,
+  "sanitized_json_files": 118,
+  "result_archives": 37,
+  "validation_reports": 37,
+  "subsampling_draws": 30,
+  "notes": [
+    "Initial validation attempts used a default Python interpreter without NumPy and exited during dependency import. Final archive revalidation used an isolated workspace environment with the frozen requirements; no pipeline or result content was changed for environment troubleshooting."
+  ],
+  "checks": {
+    "manifest_file_count": {
+      "passed": true,
+      "detail": 224
+    },
+    "all_payload_hashes_match_manifest": {
+      "passed": true,
+      "detail": []
+    },
+    "result_archive_count": {
+      "passed": true,
+      "detail": 37
+    },
+    "validation_report_count": {
+      "passed": true,
+      "detail": 37
+    },
+    "run_manifest_count": {
+      "passed": true,
+      "detail": 37
+    },
+    "subsampling_draw_count": {
+      "passed": true,
+      "detail": 30
+    },
+    "all_supplied_validation_reports_pass": {
+      "passed": true,
+      "detail": 37
+    },
+    "independent_cross_version_pass": {
+      "passed": true,
+      "detail": "PASS"
+    },
+    "protocol_version": {
+      "passed": true,
+      "detail": "paired-oof-common-seed-v2"
+    },
+    "common_fold_seed_zero": {
+      "passed": true,
+      "detail": null
+    },
+    "python_syntax": {
+      "passed": true,
+      "detail": 31
+    },
+    "no_file_over_github_100mb": {
+      "passed": true,
+      "detail": 48865286
+    },
+    "large_geo_matrix_omitted": {
+      "passed": true,
+      "detail": null
+    },
+    "old_reproducibility_note_replaced": {
+      "passed": true,
+      "detail": null
+    },
+    "documentation__README.md": {
+      "passed": true,
+      "detail": null
+    },
+    "documentation__DATA_SOURCES.md": {
+      "passed": true,
+      "detail": null
+    },
+    "documentation__RELEASE_NOTES.md": {
+      "passed": true,
+      "detail": null
+    },
+    "documentation__LICENSE": {
+      "passed": true,
+      "detail": null
+    },
+    "documentation__.gitignore": {
+      "passed": true,
+      "detail": null
+    },
+    "no_private_or_ai_platform_identifiers": {
+      "passed": true,
+      "detail": []
+    },
+    "no_secret_tokens": {
+      "passed": true,
+      "detail": []
+    },
+    "no_absolute_paths_in_json": {
+      "passed": true,
+      "detail": []
+    },
+    "all_37_release_archives_revalidate": {
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "stderr_tail": ""
+      }
+    },
+    "release_archive_revalidation_count": {
+      "passed": true,
+      "detail": 37
+    },
+    "release_archive_revalidation_status": {
+      "passed": true,
+      "detail": null
+    },
+    "summary_protocol": {
+      "passed": true,
+      "detail": null
+    },
+    "manuscript_metrics_present": {
+      "passed": true,
+      "detail": 7
+    }
+  }
+}

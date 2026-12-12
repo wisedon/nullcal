@@ -1,0 +1,31 @@
+{
+  "scenario": "sub200_s4",
+  "started_utc": "2026-12-05T04:07:11.757094+00:00",
+  "finished_utc": "2026-12-05T04:10:32.608710+00:00",
+  "command": [
+    "python",
+    ".\\pipeline_null_calibration_common_seed_v2.py",
+    "--matrix",
+    ".\\grid\\GSE43974_sub200_s4\\expr.csv",
+    "--labels",
+    ".\\grid\\GSE43974_sub200_s4\\labels.csv",
+    "--perm",
+    "200",
+    "--null-mode",
+    "leaky",
+    "--seed",
+    "0",
+    "--out",
+    ".\\paired_oof_common_seed_v2\\null_GSE43974_sub200_s4_paired_oof.json"
+  ],
+  "python": "python",
+  "pipeline_sha256": "595560564b659ab1ebf6fa3e8c7c34cb58084448e78e26c82ceec95180f8d804",
+  "input_sha256": {
+    "matrix": "642617c94f8d4c99b397838f6532c229d344cc59a248dc788751909a172fbdbf",
+    "labels": "fc21f4350e4040346ef69f7d4624ba08a1c32d0540fa10890ebb8394ee2612d4"
+  },
+  "output": ".\\paired_oof_common_seed_v2\\null_GSE43974_sub200_s4_paired_oof.json",
+  "output_sha256": "2a5eade8347d5961e6659415ee7ee992bfa8c3cae086b6a6003b37131577e6e2",
+  "validation": ".\\paired_oof_common_seed_v2\\null_GSE43974_sub200_s4_paired_oof_validation.json",
+  "status": "PASS"
+}

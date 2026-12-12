@@ -1,12 +1,10 @@
-# nullcal
-Code and reproducibility materials for the NULLCAL study.
 # NULLCAL
 
 Reproducibility materials for the NULLCAL study, manuscript v38.
 
 **Release:** v1.0.0  
 **Analysis protocol:** `paired-oof-common-seed-v2`  
-**Repository:** <https://github.com/wisedon/nullcal>
+**Repository:** https://github.com/wisedon/nullcal
 
 ## Contents
 

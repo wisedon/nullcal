@@ -1,0 +1,43 @@
+{
+  "version": "1.1",
+  "frozen_before_component_audit": "2026-11-12",
+  "screening_amendment_after_full_text_availability_check": "PMID 41512179 was removed before calculating final audited frequencies because PMC12889220 is under embargo until 2027-01-09 and has no accessible PMC full text or PDF. PMID 42486830 was retained after its full Chinese HTML body was verified on the PMC website despite an incomplete efetch XML response. PMID 40688775 was retained after full Methods and Results were verified on the PMC HTML page.",
+  "scope": "56 research articles from the frozen 90-record PubMed sampling frame; PMID 42768314 is excluded as a published correction of PMID 39794696 and PMID 41512179 is excluded for lack of accessible PMC full text. Both remain in the screening ledger.",
+  "general_rules": [
+    "Judge what the authors actually did in the article, not whether a term merely appears.",
+    "Use Methods and Results as primary evidence; Abstract, figure legends and Supplementary descriptions may corroborate actual use.",
+    "References, background discussion, unrelated examples, and purely hypothetical statements do not count.",
+    "Record a short evidence quote and section for every positive and for every changed automatic flag.",
+    "Do not change the calibrated workflow or its code on the basis of this audit; the audit first estimates reporting frequencies only."
+  ],
+  "components": {
+    "limma": {
+      "positive": "The authors actually used the R/Bioconductor limma package for differential expression or linear-model analysis in a workflow reported by the article.",
+      "negative": "limma is only cited, mentioned as an alternative, or appears in references/discussion without actual use.",
+      "boundary": "Use for differential-expression shortlisting counts even if limma was not itself the final machine-learning selector."
+    },
+    "LASSO": {
+      "positive": "The authors actually fitted LASSO (least absolute shrinkage and selection operator) regression for feature selection or model construction in the article's hub-gene/signature workflow.",
+      "negative": "LASSO is only cited or mentioned, or another penalized method is used without LASSO.",
+      "boundary": "LASSO used for a related prognostic/diagnostic signature counts; record the exact role in the evidence note."
+    },
+    "SVM-RFE": {
+      "positive": "The authors actually used support vector machine recursive feature elimination to rank or select features in the article's workflow.",
+      "negative": "Only a generic RFE method, another estimator's RFE, or a citation/mention without actual SVM-RFE use is present.",
+      "boundary": "The evidence must support both SVM and recursive feature elimination, explicitly or through an unambiguous named implementation."
+    },
+    "cross_validation_any": {
+      "positive": "The authors actually performed k-fold, repeated, stratified, leave-one-out or another explicit cross-validation procedure at any stage of the reported hub-gene/model workflow, including hyperparameter tuning.",
+      "negative": "A train/test split alone, resampling without cross-validation, or a mere citation/mention is present.",
+      "boundary": "Also classify cross_validation_final_evaluation separately: positive only when out-of-fold/cross-validated predictions evaluate the final model or signature, rather than solely tuning LASSO or other hyperparameters."
+    },
+    "external_validation_model": {
+      "positive": "An independent cohort or dataset not used for feature selection, model fitting or tuning was used to evaluate the final model/signature or its diagnostic/prognostic performance.",
+      "negative": "Only internal validation, a random train/test split from the same dataset, or use of another dataset for differential-expression confirmation is present.",
+      "boundary": "Record expression_only_validation separately when an independent dataset validates gene expression but not the final model/signature; such expression-only validation does not count as external model validation."
+    }
+  },
+  "output_fields": [
+    "pmid", "pmcid", "title", "automatic flags", "manual flags", "evidence section and quote", "correction reason", "cross_validation_final_evaluation", "expression_only_validation", "auditor", "audit_status"
+  ]
+}

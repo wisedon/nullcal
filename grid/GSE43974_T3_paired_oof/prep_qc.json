@@ -1,0 +1,29 @@
+{
+  "rule": "Sample identifier contains _T3_; one sample per full donor group; no outcome-based selection",
+  "source": {
+    "labels": ".\\grid\\GSE43974\\labels.csv",
+    "matrix": ".\\grid\\GSE43974\\expr.csv",
+    "labels_sha256": "ebdb1d01f04dc8c2cdff0a9db5d7fbea8c067b5e0832c4d60c467c8517abeb7f",
+    "matrix_sha256": "797c3200207bd4554a51fd9bdafd13928cfe81808ec052873eb18d5318a0c8ca"
+  },
+  "output": {
+    "labels_sha256": "a7c29ec027916c54eefa405cad8361455b35878e01012e3a436c81faeda70fb6",
+    "matrix_sha256": "21afaef04371337035c9c7dff0be589ec74b08c4aa644d701c977b9ca034703b"
+  },
+  "n_samples": 203,
+  "n_donors": 203,
+  "counts": {
+    "deceased": {
+      "samples": 169,
+      "donors": 169
+    },
+    "living": {
+      "samples": 34,
+      "donors": 34
+    }
+  },
+  "limitations": [
+    "Controls biopsy time point only",
+    "Does not eliminate donor-background, BD/DCD-composition, chip or other technical differences"
+  ]
+}

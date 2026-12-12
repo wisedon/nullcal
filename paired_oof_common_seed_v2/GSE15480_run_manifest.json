@@ -1,0 +1,31 @@
+{
+  "scenario": "GSE15480",
+  "finished_utc": "2026-12-05T03:16:43.566073+00:00",
+  "pipeline_sha256": "595560564b659ab1ebf6fa3e8c7c34cb58084448e78e26c82ceec95180f8d804",
+  "output": ".\\paired_oof_common_seed_v2\\null_GSE15480_paired_oof_1000.json",
+  "output_sha256": "ebe9813533fd174ab2ac03e22d374bb4b654c023a5c6a78049e0fdba2c49b0c8",
+  "validation": ".\\paired_oof_common_seed_v2\\null_GSE15480_paired_oof_1000_validation.json",
+  "chunks": [
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE15480_0000_0199.json",
+      "sha256": "d81db730844c07d020b424d016996de80bf5aa2317a5588aa12fe5391ef86000"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE15480_0200_0399.json",
+      "sha256": "3c0cbd34d2e8ced6726bdefdf18dd5e8ce398f02897fd1b640ebe52e45c315ed"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE15480_0400_0599.json",
+      "sha256": "49f7385181ae0dbf34a4c9ee4714382c67ee2f89f50b31a21b3ff45244454267"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE15480_0600_0799.json",
+      "sha256": "3bca3c3e605e1610ddd5c89e9fff892597dd9c86fa9c85f5055d788f90a5cd1c"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE15480_0800_0999.json",
+      "sha256": "242a9605ad6d856460636389f07c431af11fe36a9f399f4b71da25ed403d2793"
+    }
+  ],
+  "status": "PASS"
+}

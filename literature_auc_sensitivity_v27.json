@@ -1,0 +1,42 @@
+{
+  "analysis": "Frozen extraction-error audit versus source-verified deduplicated candidate subset",
+  "audit_date": "2026-11-29",
+  "primary_set": "source_verified_body_text_candidate_subset",
+  "scope": "Only the 77 post-exclusion candidate body-text values were audited; this is not an exhaustive re-extraction of every AUC in each article.",
+  "counting_rule": "Exact numeric AUC stated in author-written narrative or a formal caption. Repeated descriptions of the same gene/model/dataset result are deduplicated. Image-only values, inequalities, thresholds and range endpoints are excluded. Values outside the original candidate set are not added.",
+  "sets": {
+    "frozen_body_auto": {
+      "n_values": 56,
+      "n_papers": 18,
+      "value_median": 0.8454999999999999,
+      "value_q25": 0.7775000000000001,
+      "value_q75": 0.91675,
+      "per_paper_max_median": 0.903,
+      "per_paper_max_q25": 0.85975,
+      "per_paper_max_q75": 0.97375,
+      "n_paper_max_ge_0_8": 16
+    },
+    "verified_body_text": {
+      "n_values": 62,
+      "n_papers": 19,
+      "value_median": 0.9235,
+      "value_q25": 0.8305,
+      "value_q75": 0.9915,
+      "per_paper_max_median": 0.955,
+      "per_paper_max_q25": 0.893,
+      "per_paper_max_q75": 0.991,
+      "n_paper_max_ge_0_8": 18
+    },
+    "extended_with_abstract": {
+      "n_values": 63,
+      "n_papers": 20,
+      "value_median": 0.93,
+      "value_q25": 0.831,
+      "value_q75": 0.991,
+      "per_paper_max_median": 0.95,
+      "per_paper_max_q25": 0.895,
+      "per_paper_max_q75": 0.9904999999999999,
+      "n_paper_max_ge_0_8": 19
+    }
+  }
+}

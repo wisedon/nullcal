@@ -1,0 +1,31 @@
+{
+  "scenario": "GSE43974_donor",
+  "finished_utc": "2026-12-05T02:55:53.998792+00:00",
+  "pipeline_sha256": "595560564b659ab1ebf6fa3e8c7c34cb58084448e78e26c82ceec95180f8d804",
+  "output": ".\\paired_oof_common_seed_v2\\null_GSE43974_donor_auc_paired_oof_1000.json",
+  "output_sha256": "7108c1eb3c0dcff8aa03fa8c0aa6f86693ae4c5f88edb16433772ffaef34fb39",
+  "validation": ".\\paired_oof_common_seed_v2\\null_GSE43974_donor_auc_paired_oof_1000_validation.json",
+  "chunks": [
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE43974_donor_0000_0199.json",
+      "sha256": "2822e29817dc544d5f45fa60ceae87a727443f142be728d3265e7b47d353fbcc"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE43974_donor_0200_0399.json",
+      "sha256": "e6d384979ae0cc11776204aec8fb8eafdf5008342b105c53942a51c231c9e319"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE43974_donor_0400_0599.json",
+      "sha256": "9d8a6333c79303d927c7459958b5663ff825d4f001fccc8a970e527f13ff7706"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE43974_donor_0600_0799.json",
+      "sha256": "4561d89f818d8cfa4b1b050646ec7391018df33cc3874586860d7f12370d416d"
+    },
+    {
+      "file": ".\\paired_oof_common_seed_v2\\chunks\\GSE43974_donor_0800_0999.json",
+      "sha256": "09dc4b44aa71575bed457f20aa783c1cb83c056d29eae3b1ed02e5eb915fb1a2"
+    }
+  ],
+  "status": "PASS"
+}
